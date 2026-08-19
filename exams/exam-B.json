@@ -1,0 +1,2424 @@
+{
+ "exam_id": "MA-AGRONOME-2026-B",
+ "titre": "Épreuve B — Ingénieur Agronome",
+ "sous_titre": "Ministère de l'Agriculture — République Islamique de Mauritanie",
+ "version": "50 questions · niveau confirmé, second palier de la progression A → C",
+ "duree_secondes_par_question": 144,
+ "bareme": {
+  "points_par_question": 1.0,
+  "credit_partiel": true,
+  "penalite_par_option_fausse": "1/nb_correctes",
+  "plancher_par_question": 0
+ },
+ "questions": [
+  {
+   "id": "B1",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un périmètre irrigué doit réduire sa consommation d'eau sans perte de rendement. Le conseiller propose de passer de la submersion permanente à une alternance d'assecs contrôlés, en suivant le niveau de la nappe dans un tube perforé enfoncé dans le sol de la parcelle. Quelles conditions et pratiques rendent cette technique sûre ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Ne réinonder que lorsque le niveau d'eau dans le tube est descendu à une profondeur seuil de l'ordre de 15 cm sous la surface du sol, et non attendre le dessèchement visible.",
+     "correcte": true,
+     "feedback": "Correct. Le tube d'observation est l'outil de décision : la racine puise encore dans la frange capillaire tant que le seuil n'est pas franchi."
+    },
+    {
+     "id": "b",
+     "texte": "Maintenir en revanche une lame d'eau continue pendant la floraison, phase la plus sensible au déficit hydrique.",
+     "correcte": true,
+     "feedback": "Correct. On suspend les assecs autour de l'initiation paniculaire et de la floraison, phases critiques."
+    },
+    {
+     "id": "c",
+     "texte": "Disposer d'une maîtrise de l'eau permettant de réinonder la parcelle au moment voulu, faute de quoi la technique se transforme en stress hydrique subi.",
+     "correcte": true,
+     "feedback": "Correct. C'est la condition préalable la plus souvent négligée : sans tour d'eau fiable, la technique est inapplicable."
+    },
+    {
+     "id": "d",
+     "texte": "Prévoir un renforcement du désherbage, les phases d'assec favorisant la levée des adventices habituellement contrôlées par la lame d'eau.",
+     "correcte": true,
+     "feedback": "Correct. La contrepartie agronomique principale de l'assec est la reprise de la pression des adventices."
+    },
+    {
+     "id": "e",
+     "texte": "Appliquer les assecs quelle que soit la salinité du sol, l'alternance limitant par elle-même l'accumulation des sels.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est l'inverse : l'assec concentre les sels dans la zone racinaire et la technique est déconseillée sur sols salins."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre conditions proposées sont exactes."
+    }
+   ],
+   "feedback_general": "L'alternance d'assecs et de submersions permet de réduire fortement les volumes d'eau appliqués sans perte de rendement, à quatre conditions cumulatives : un seuil de réinondation objectivé par un tube d'observation, la suspension des assecs autour de la floraison, une maîtrise réelle du tour d'eau, et un renforcement du désherbage. Elle est en revanche contre-indiquée sur sols salins ou sodiques, où l'évaporation en phase sèche remonte les sels vers la zone racinaire, et sur sols très perméables où le réhumectage coûte plus qu'il ne rapporte.",
+   "source": "IRRI, Alternate Wetting and Drying — Rice Knowledge Bank ; AfricaRice, Économie d'eau en riziculture irriguée."
+  },
+  {
+   "id": "B2",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "En zone pluviale, un projet veut promouvoir l'association mil-niébé plutôt que les cultures pures, sur des sols pauvres et dans un contexte de pluviométrie irrégulière. Quels arguments agronomiques justifient cette orientation ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "La fixation symbiotique d'azote par la légumineuse améliore le bilan azoté du système, en particulier pour la culture suivante.",
+     "correcte": true,
+     "feedback": "Correct. Une part de l'azote fixé bénéficie au système, surtout si les résidus de niébé restent sur la parcelle."
+    },
+    {
+     "id": "b",
+     "texte": "L'association réduit le risque global : les deux espèces n'ont ni le même cycle ni la même sensibilité aux accidents climatiques.",
+     "correcte": true,
+     "feedback": "Correct. La sécurisation par diversification est l'argument central en pluviométrie irrégulière."
+    },
+    {
+     "id": "c",
+     "texte": "La couverture du sol est plus rapide et plus complète, ce qui limite l'érosion et l'évaporation directe.",
+     "correcte": true,
+     "feedback": "Correct. Le port étalé du niébé complète la couverture verticale du mil."
+    },
+    {
+     "id": "d",
+     "texte": "Le décalage du semis du niébé de deux à trois semaines après celui du mil limite la concurrence pendant la phase d'installation de la céréale.",
+     "correcte": true,
+     "feedback": "Correct. Le décalage de semis est le réglage technique qui rend l'association performante plutôt que concurrentielle."
+    },
+    {
+     "id": "e",
+     "texte": "L'association garantit un rendement en grain de mil supérieur à celui de la culture pure de mil.",
+     "correcte": false,
+     "feedback": "Incorrect. Le rendement de la céréale seule est généralement légèrement inférieur en association ; c'est la productivité totale de la parcelle qui progresse."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre arguments proposés sont exacts."
+    }
+   ],
+   "feedback_general": "L'intérêt d'une association ne se juge pas sur le rendement d'une seule espèce mais sur la productivité globale de la parcelle, mesurée par exemple par le coefficient de surface équivalente : une valeur supérieure à 1 signifie qu'il faudrait plus d'un hectare en cultures pures pour produire autant qu'un hectare en association. À cela s'ajoutent la réduction du risque, la couverture du sol et l'apport azoté. La performance dépend fortement du réglage agronomique : densités respectives, disposition, et surtout décalage du semis de la légumineuse.",
+   "source": "ICRISAT, Cereal-legume intercropping in the Sahel ; Memento de l'agronome, CIRAD-GRET."
+  },
+  {
+   "id": "B3",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Une parcelle de riz irrigué verse massivement quinze jours avant la récolte, après un coup de vent modéré. Constats : densité de semis très élevée, 200 kg N/ha dont un apport tardif au stade épiaison, aucune fertilisation potassique depuis trois campagnes, variété à paille haute, lame d'eau maintenue profonde jusqu'à la récolte. Quelle combinaison de mesures prévient le mieux ce phénomène l'an prochain ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Réduire et avancer les apports azotés, rétablir la fertilisation potassique, ramener la densité à la norme, et assécher la parcelle avant la maturité.",
+     "correcte": true,
+     "feedback": "Correct. Ces quatre leviers agissent tous sur la solidité de la base des tiges et sur l'ancrage racinaire."
+    },
+    {
+     "id": "b",
+     "texte": "Augmenter la dose d'azote plus tôt dans le cycle pour renforcer les tiges.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est l'excès d'azote qui allonge les entre-nœuds et fragilise la tige, quelle que soit la date."
+    },
+    {
+     "id": "c",
+     "texte": "Maintenir une lame d'eau plus profonde jusqu'à la récolte pour soutenir les tiges.",
+     "correcte": false,
+     "feedback": "Incorrect. Une lame profonde en fin de cycle ramollit le sol, dégrade l'ancrage racinaire et aggrave la verse."
+    },
+    {
+     "id": "d",
+     "texte": "Augmenter encore la densité de semis pour que les plants se soutiennent mutuellement.",
+     "correcte": false,
+     "feedback": "Incorrect. La forte densité produit des tiges étiolées et fines : c'est un facteur de verse, pas un remède."
+    },
+    {
+     "id": "e",
+     "texte": "Traiter avec un fongicide, la verse étant systématiquement d'origine parasitaire.",
+     "correcte": false,
+     "feedback": "Incorrect. Une pourriture des gaines peut y contribuer, mais l'énoncé décrit un faisceau de causes agronomiques."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première proposition regroupe exactement les leviers pertinents."
+    }
+   ],
+   "feedback_general": "La verse résulte du déséquilibre entre le poids porté par la tige et sa résistance mécanique, elle-même dépendante de la nutrition et de l'ancrage racinaire. Quatre facteurs de l'énoncé se cumulent : azote excessif et tardif qui allonge les entre-nœuds, carence potassique qui réduit la rigidité des parois, densité excessive qui étiole les tiges, et lame d'eau profonde en fin de cycle qui affaiblit l'ancrage. Le choix variétal constitue un cinquième levier de moyen terme, les variétés semi-naines ayant été sélectionnées précisément sur ce critère.",
+   "source": "IRRI, Rice Doctor — Lodging ; AfricaRice, Conduite de la fertilisation du riz irrigué."
+  },
+  {
+   "id": "B4",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un maraîcher cultive tomate puis gombo puis aubergine sur les mêmes planches depuis six ans. Les plants dépérissent, jaunissent et flétrissent aux heures chaudes ; à l'arrachage, les racines portent de nombreux renflements arrondis. Quelles mesures de gestion sont pertinentes ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Rompre la succession en introduisant des cultures non-hôtes ou peu sensibles, par exemple des céréales, pendant plusieurs cycles.",
+     "correcte": true,
+     "feedback": "Correct. La rotation longue avec des non-hôtes est la mesure de fond contre les nématodes à galles."
+    },
+    {
+     "id": "b",
+     "texte": "Pratiquer une solarisation du sol en saison chaude sous film plastique transparent sur sol humide.",
+     "correcte": true,
+     "feedback": "Correct. La solarisation réduit fortement les populations dans l'horizon superficiel, et le climat local y est très favorable."
+    },
+    {
+     "id": "c",
+     "texte": "Utiliser des porte-greffes ou des variétés porteuses de résistance aux nématodes à galles lorsqu'elles existent.",
+     "correcte": true,
+     "feedback": "Correct. La résistance variétale ou le greffage est une solution efficace en maraîchage intensif."
+    },
+    {
+     "id": "d",
+     "texte": "Éliminer et détruire les systèmes racinaires infestés en fin de culture plutôt que de les enfouir.",
+     "correcte": true,
+     "feedback": "Correct. Les galles enfouies réalimentent directement le stock du sol."
+    },
+    {
+     "id": "e",
+     "texte": "Renforcer la fertilisation azotée pour compenser le jaunissement observé.",
+     "correcte": false,
+     "feedback": "Incorrect. Le jaunissement est la conséquence d'un système racinaire non fonctionnel : l'azote supplémentaire ne sera pas absorbé."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre mesures proposées sont pertinentes."
+    }
+   ],
+   "feedback_general": "Les renflements arrondis sur racines signent une attaque de nématodes à galles du genre Meloidogyne, favorisée par une succession de solanacées et de cultures sensibles sur le même sol. La gestion est nécessairement combinatoire : rotation avec non-hôtes, assainissement du sol par solarisation, matériel végétal résistant ou greffé, destruction des racines infestées et hygiène des plants de pépinière. Le diagnostic est simple à poser au champ, mais il est fréquemment confondu avec une carence ou un problème d'irrigation, ce qui conduit à des corrections inutiles.",
+   "source": "FAO/AVRDC, Gestion des nématodes en cultures maraîchères tropicales ; CIRAD, Protection intégrée des cultures maraîchères."
+  },
+  {
+   "id": "B5",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Sur un versant cultivé en pluvial, les sols sont encroûtés, le ruissellement est important dès les premières pluies et les rendements sont très irréguliers. Le projet veut installer des aménagements de conservation des eaux et des sols. Quel principe doit guider la conception ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Combiner des ouvrages qui ralentissent et infiltrent le ruissellement le long des courbes de niveau avec des techniques de concentration de l'eau et de la fertilité au poste de plantation, et traiter le versant de l'amont vers l'aval.",
+     "correcte": true,
+     "feedback": "Correct. Ralentir, infiltrer, concentrer, et traiter le bassin versant de haut en bas : ce sont les quatre principes de base."
+    },
+    {
+     "id": "b",
+     "texte": "Concentrer tous les moyens sur les parcelles de bas de versant, les plus productives.",
+     "correcte": false,
+     "feedback": "Incorrect. Aménager l'aval sans traiter l'amont expose les ouvrages à des flux qu'ils ne peuvent pas absorber."
+    },
+    {
+     "id": "c",
+     "texte": "Creuser des fossés dans le sens de la pente pour évacuer rapidement l'eau excédentaire.",
+     "correcte": false,
+     "feedback": "Incorrect. Un fossé dans le sens de la pente accélère le ruissellement et déclenche le ravinement."
+    },
+    {
+     "id": "d",
+     "texte": "Labourer profondément l'ensemble du versant chaque année pour rompre la croûte.",
+     "correcte": false,
+     "feedback": "Incorrect. Le labour généralisé sans structure de rétention expose le sol nu et accélère la reprise de l'encroûtement."
+    },
+    {
+     "id": "e",
+     "texte": "Remplacer les cultures par une mise en défens intégrale de tout le versant.",
+     "correcte": false,
+     "feedback": "Incorrect. La mise en défens a sa place sur les zones les plus dégradées, mais elle ne constitue pas une réponse pour des terres cultivées."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première proposition énonce les principes attendus."
+    }
+   ],
+   "feedback_general": "La conservation des eaux et des sols en zone sahélienne repose sur une logique de bassin versant. Les ouvrages perpendiculaires à la pente, cordons pierreux, diguettes ou bandes enherbées, ralentissent la lame ruisselante et forcent l'infiltration. Les techniques de poquets, zaï ou demi-lunes, concentrent au point de plantation l'eau et la matière organique, ce qui permet une reprise de production immédiate sur sol encroûté. La règle d'ordre est de traiter de l'amont vers l'aval, sous peine de surcharger les ouvrages aval, et de coupler systématiquement l'ouvrage physique à un apport organique, sans lequel le gain hydrique reste peu valorisé.",
+   "source": "CILSS, Bonnes pratiques de gestion durable des terres au Sahel ; FAO, Conservation des eaux et des sols."
+  },
+  {
+   "id": "B6",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un programme veut réhabiliter des oasis en déclin, où l'organisation traditionnelle en trois strates, palmier dattier, arbres fruitiers et cultures basses, s'est dégradée. Quelles caractéristiques de ce système justifient qu'on le préserve plutôt que de le remplacer par des plantations monospécifiques ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "L'étagement crée un microclimat qui réduit l'évapotranspiration des strates inférieures et les protège des vents chauds.",
+     "correcte": true,
+     "feedback": "Correct. C'est le principe fondateur de l'oasis : le palmier fabrique les conditions de culture des strates basses."
+    },
+    {
+     "id": "b",
+     "texte": "La diversité des productions étale les revenus dans l'année et réduit l'exposition à un accident sur une seule spéculation.",
+     "correcte": true,
+     "feedback": "Correct. La sécurisation économique est un argument aussi solide que l'argument agronomique."
+    },
+    {
+     "id": "c",
+     "texte": "L'association avec des cultures fourragères et l'élevage permet le recyclage de la matière organique, indispensable sur ces sols pauvres.",
+     "correcte": true,
+     "feedback": "Correct. Le bouclage du cycle de la matière organique est vital dans un système où le sol est très minéral."
+    },
+    {
+     "id": "d",
+     "texte": "La productivité totale par unité de surface et par unité d'eau est généralement supérieure à celle d'une monoculture équivalente.",
+     "correcte": true,
+     "feedback": "Correct. C'est le même principe que pour les associations culturales, ici appliqué à un système pérenne étagé."
+    },
+    {
+     "id": "e",
+     "texte": "Le système étagé supprime le besoin d'entretenir le réseau d'irrigation traditionnel.",
+     "correcte": false,
+     "feedback": "Incorrect. La dégradation des réseaux traditionnels est au contraire l'une des premières causes du déclin oasien."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre caractéristiques proposées sont exactes."
+    }
+   ],
+   "feedback_general": "L'oasis est un agroécosystème construit, où la strate haute crée les conditions climatiques rendant possibles les strates inférieures. Sa performance ne se lit pas sur le rendement d'une espèce mais sur la production totale par unité d'eau mobilisée, sur l'étalement du revenu et sur le recyclage de la fertilité. Les facteurs de déclin sont bien identifiés : dégradation des réseaux hydrauliques traditionnels, morcellement foncier et indivision, salinisation, ensablement, vieillissement du patrimoine phœnicicole et abandon lié à l'exode. Un projet de réhabilitation doit traiter ces causes, pas seulement replanter.",
+   "source": "FAO, Systèmes oasiens et gestion durable ; CIHEAM, Les oasis du Maghreb et du Sahel."
+  },
+  {
+   "id": "B7",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Après une récolte de riz, un producteur envisage de conduire une repousse à partir des chaumes plutôt que de réinstaller une culture complète. Quelle appréciation technique est correcte ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "La repousse peut donner un rendement complémentaire limité, de l'ordre de la moitié ou moins du cycle principal, pour un coût très réduit, mais elle exige une coupe haute, une remise en eau et une fertilisation azotée rapides, et elle entretient les bioagresseurs entre campagnes.",
+     "correcte": true,
+     "feedback": "Correct. C'est un compromis à évaluer parcelle par parcelle, avec un avantage économique réel et un coût sanitaire à ne pas négliger."
+    },
+    {
+     "id": "b",
+     "texte": "La repousse donne un rendement équivalent à celui du cycle principal, pour un coût nul.",
+     "correcte": false,
+     "feedback": "Incorrect. Le rendement d'une repousse est très inférieur et son coût n'est pas nul."
+    },
+    {
+     "id": "c",
+     "texte": "La repousse est sans effet sur la pression des ravageurs et des maladies du périmètre.",
+     "correcte": false,
+     "feedback": "Incorrect. Les chaumes en végétation servent de relais aux foreurs, cécidomyies et pathogènes entre deux campagnes."
+    },
+    {
+     "id": "d",
+     "texte": "La repousse doit être conduite après une coupe très basse au ras du sol, qui stimule le départ des bourgeons.",
+     "correcte": false,
+     "feedback": "Incorrect. La coupe basse détruit les bourgeons des nœuds inférieurs et compromet la repousse."
+    },
+    {
+     "id": "e",
+     "texte": "La repousse dispense de toute fertilisation azotée puisque la parcelle a déjà été fertilisée.",
+     "correcte": false,
+     "feedback": "Incorrect. Un apport azoté rapide après la coupe conditionne au contraire le départ des talles."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première appréciation est exacte et nuancée."
+    }
+   ],
+   "feedback_general": "La conduite d'une repousse est une option opportuniste, intéressante lorsque la fenêtre climatique restante est insuffisante pour un cycle complet et que la main-d'œuvre ou la trésorerie manquent. Elle suppose des chaumes vigoureux, une coupe assez haute pour préserver les bourgeons des nœuds bas, une remise en eau et un apport azoté sans délai. Ses limites tiennent au rendement, à l'hétérogénéité de maturité qui complique la récolte, et surtout à la continuité végétale qu'elle crée entre deux campagnes : c'est un argument fort contre sa généralisation à l'échelle d'un périmètre soumis à une forte pression de ravageurs.",
+   "source": "IRRI, Ratoon rice management ; AfricaRice, Fiches techniques riziculture."
+  },
+  {
+   "id": "B8",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Un maraîcher a semé en direct 0,5 ha de carotte. La levée est très faible et irrégulière, avec des zones entièrement vides. Constats : lot de semences neuf, dont le bulletin d'analyse indique 88 % de germination ; semis effectué sur un lit de semence motteux non affiné, à une profondeur variant de 0,5 à 4 cm ; parcelle irriguée à la raie tous les six jours après le semis, avec formation d'une croûte de battance après chaque irrigation ; températures de surface du sol dépassant 45 °C en journée ; aucun ravageur ni symptôme de maladie observés. Quelle action corrigerait la situation pour le prochain semis ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Augmenter la dose de semis de 50 % pour compenser la faible levée.",
+     "correcte": false,
+     "feedback": "Incorrect. On compense un symptôme par du gaspillage sans traiter les causes, et l'hétérogénéité persiste."
+    },
+    {
+     "id": "b",
+     "texte": "Changer de fournisseur de semences, la faculté germinative annoncée étant insuffisante.",
+     "correcte": false,
+     "feedback": "Incorrect. 88 % de germination est une valeur normale et conforme : l'énoncé écarte l'hypothèse semencière."
+    },
+    {
+     "id": "c",
+     "texte": "Traiter les semences avec un insecticide de sol avant semis.",
+     "correcte": false,
+     "feedback": "Incorrect. L'énoncé exclut explicitement tout ravageur et toute maladie."
+    },
+    {
+     "id": "d",
+     "texte": "Semer plus profondément, à 4 cm uniformément, pour placer la graine dans un horizon plus frais.",
+     "correcte": false,
+     "feedback": "Incorrect. Une petite graine comme la carotte n'a pas les réserves nécessaires pour émerger de 4 cm."
+    },
+    {
+     "id": "e",
+     "texte": "Espacer davantage les irrigations, à un tour d'eau de dix jours, pour limiter la formation de la croûte de battance.",
+     "correcte": false,
+     "feedback": "Incorrect. Cela assécherait le lit de semence, alors que la germination exige une humidité continue en surface."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": true,
+     "feedback": "Correct. Trois causes agissent simultanément : lit de semence grossier, profondeur irrégulière, et croûte de battance sur un sol surchauffé. Aucune option ne les traite."
+    },
+    {
+     "id": "f",
+     "texte": "Repousser le semis de trois mois, la période étant thermiquement défavorable.",
+     "correcte": false,
+     "feedback": "Incorrect. Le décalage peut aider, mais il ne corrige ni la préparation du lit de semence ni la battance : le problème se reproduirait."
+    }
+   ],
+   "feedback_general": "L'énoncé neutralise successivement les hypothèses les plus commodes : semence conforme, absence de bioagresseur. Restent trois causes physiques concomitantes. Un lit de semence motteux empêche le contact terre-graine et donc l'imbibition ; une profondeur variant de 0,5 à 4 cm garantit l'irrégularité pour une petite graine ; une croûte de battance formée après chaque irrigation bloque mécaniquement l'émergence, sur un sol dont la température de surface dépasse le seuil létal. La conduite correcte associe un lit de semence finement préparé, un semis à profondeur régulière autour de 1 cm avec un semoir ou un rayonneur, des irrigations légères et fréquentes maintenant l'humidité sans battre le sol, et une protection de la surface par mulch ou paillage jusqu'à la levée. C'est un cas typique où chaque option isolée est plausible et où le raisonnement doit rester multifactoriel.",
+   "source": "FAO, Manuel de production maraîchère en zones chaudes ; Memento de l'agronome, CIRAD-GRET."
+  },
+  {
+   "id": "B9",
+   "domaine": "Agronomie & systèmes de culture",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Un projet veut promouvoir la restitution au sol des résidus de culture pour restaurer la fertilité. Sur le terrain, les résidus de mil et les fanes de niébé sont intégralement collectés pour l'alimentation du bétail en saison sèche, et constituent une ressource stratégique pour les éleveurs. Quelle position technique est la plus défendable ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Reconnaître l'arbitrage entre usages concurrents et rechercher des solutions qui augmentent la biomasse totale disponible ou substituent d'autres sources fourragères, plutôt que d'imposer une restitution qui priverait l'élevage.",
+     "correcte": true,
+     "feedback": "Correct. La restitution des résidus n'a de sens que si l'on résout d'abord la concurrence d'usage, sinon la recommandation ne sera pas suivie."
+    },
+    {
+     "id": "b",
+     "texte": "Imposer par voie réglementaire la restitution intégrale des résidus au sol, la fertilité étant un bien commun prioritaire.",
+     "correcte": false,
+     "feedback": "Incorrect. Une règle qui supprime une ressource stratégique sans alternative n'est ni applicable, ni équitable."
+    },
+    {
+     "id": "c",
+     "texte": "Considérer que la question est sans objet, la fertilisation minérale pouvant intégralement remplacer la matière organique.",
+     "correcte": false,
+     "feedback": "Incorrect. L'engrais minéral n'apporte ni carbone, ni structure, ni capacité de rétention : la substitution est illusoire."
+    },
+    {
+     "id": "d",
+     "texte": "Recommander le brûlis des résidus sur place, qui restitue les minéraux sans priver les éleveurs de la ressource.",
+     "correcte": false,
+     "feedback": "Incorrect. Le brûlis volatilise l'azote et le carbone et prive à la fois le sol et le troupeau."
+    },
+    {
+     "id": "e",
+     "texte": "Trancher en faveur de l'élevage et abandonner tout objectif de restitution organique.",
+     "correcte": false,
+     "feedback": "Incorrect. Renoncer à l'objectif n'est pas un arbitrage, c'est un abandon du problème."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première position correspond à la démarche attendue."
+    }
+   ],
+   "feedback_general": "La concurrence d'usage des résidus de culture est l'un des verrous les mieux documentés des systèmes agropastoraux sahéliens : le même produit est simultanément support de fertilité, aliment du bétail, combustible et matériau. Une recommandation technique ignorant cet arbitrage n'est pas appliquée. Les voies de sortie sont additives plutôt que restrictives : augmenter la production totale de biomasse par des cultures fourragères dédiées ou l'agroforesterie, valoriser le passage par l'animal en organisant le parcage et la collecte des déjections, améliorer la qualité des fourrages pour réduire les quantités nécessaires, et hiérarchiser les parcelles à restituer en priorité plutôt que viser une restitution universelle.",
+   "source": "ILRI/CIRAD, Crop residue trade-offs in mixed crop-livestock systems ; FAO, Intégration agriculture-élevage au Sahel."
+  },
+  {
+   "id": "B10",
+   "domaine": "Sols, fertilité & fertilisation",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Dans un bas-fond mis en riziculture, les plants présentent après trois semaines de submersion un bronzage caractéristique : petits points brun-rouille sur les feuilles âgées, qui confluent et donnent un aspect orangé, avec un système racinaire brun-noir et peu ramifié. L'analyse indique un sol acide (pH 4,7), riche en fer, et l'eau d'inondation dégage une odeur de vase. Quel est le diagnostic et la correction adaptée ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Toxicité ferreuse : drainer temporairement la parcelle pour réoxyder le sol, corriger l'acidité par un amendement calcique et rétablir une nutrition équilibrée en potassium et phosphore.",
+     "correcte": true,
+     "feedback": "Correct. Le drainage intermittent réoxyde le fer ferreux soluble, l'amendement calcique remonte le pH, et une bonne nutrition renforce la barrière racinaire d'oxydation."
+    },
+    {
+     "id": "b",
+     "texte": "Carence en zinc : appliquer du sulfate de zinc au sol.",
+     "correcte": false,
+     "feedback": "Incorrect. La carence en zinc s'observe sur sols alcalins et calcaires, pas à pH 4,7, et les symptômes sont basaux et non un bronzage généralisé."
+    },
+    {
+     "id": "c",
+     "texte": "Excès d'azote : suspendre les apports d'urée.",
+     "correcte": false,
+     "feedback": "Incorrect. L'excès d'azote donne un feuillage vert foncé et une sensibilité aux maladies, pas un bronzage rouille."
+    },
+    {
+     "id": "d",
+     "texte": "Salinité : lessiver la parcelle par une irrigation abondante.",
+     "correcte": false,
+     "feedback": "Incorrect. La salinité se traduit par un dessèchement des pointes foliaires et n'est pas cohérente avec un pH de 4,7."
+    },
+    {
+     "id": "e",
+     "texte": "Helminthosporiose : appliquer un fongicide de contact.",
+     "correcte": false,
+     "feedback": "Incorrect. Elle donne des lésions ovales à halo, non un bronzage diffus, et l'état racinaire décrit oriente vers un désordre du sol."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La toxicité ferreuse est bien le diagnostic attendu."
+    }
+   ],
+   "feedback_general": "En conditions réduites, le fer ferrique insoluble est réduit en fer ferreux soluble, absorbé en excès par le riz : c'est la toxicité ferreuse, très fréquente dans les bas-fonds acides d'Afrique de l'Ouest. Trois indices convergent ici : pH bas, sol riche en fer, milieu fortement réducteur. La gestion combine des mesures hydrauliques, drainage intermittent et aménagement permettant l'évacuation des eaux réduites, des mesures chimiques, amendement calcique et fertilisation équilibrée, et des mesures variétales, plusieurs variétés tolérantes ayant été sélectionnées pour ces milieux. Une plante bien nourrie développe une meilleure capacité d'oxydation rhizosphérique, ce qui limite l'absorption du fer.",
+   "source": "AfricaRice, Iron toxicity in lowland rice ; IRRI, Rice Doctor."
+  },
+  {
+   "id": "B11",
+   "domaine": "Sols, fertilité & fertilisation",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "La recommandation pour une culture est de 90 kg N, 45 kg P₂O₅ et 45 kg K₂O par hectare. Vous disposez d'un engrais composé NPK 15-15-15 et d'urée à 46 % de N. Vous décidez de couvrir la totalité des besoins en phosphore et en potassium par le composé. Quelles quantités faut-il prévoir par hectare ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "300 kg de NPK 15-15-15 et environ 98 kg d'urée.",
+     "correcte": true,
+     "feedback": "Correct. 45 / 0,15 = 300 kg de composé, qui apportent aussi 45 kg N ; reste 45 kg N, soit 45 / 0,46 ≈ 98 kg d'urée."
+    },
+    {
+     "id": "b",
+     "texte": "300 kg de NPK 15-15-15 et environ 196 kg d'urée.",
+     "correcte": false,
+     "feedback": "Incorrect. L'azote apporté par le composé a été ignoré dans le calcul du complément."
+    },
+    {
+     "id": "c",
+     "texte": "600 kg de NPK 15-15-15 et aucune urée.",
+     "correcte": false,
+     "feedback": "Incorrect. Cette dose couvrirait bien l'azote mais doublerait les apports de phosphore et de potassium par rapport à la recommandation."
+    },
+    {
+     "id": "d",
+     "texte": "450 kg de NPK 15-15-15 et environ 49 kg d'urée.",
+     "correcte": false,
+     "feedback": "Incorrect. 450 kg de composé apporteraient 67,5 kg de P₂O₅ et de K₂O, au-delà de la recommandation."
+    },
+    {
+     "id": "e",
+     "texte": "200 kg de NPK 15-15-15 et environ 130 kg d'urée.",
+     "correcte": false,
+     "feedback": "Incorrect. 200 kg de composé n'apportent que 30 kg de P₂O₅ et de K₂O, en deçà de la recommandation."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première combinaison est exacte."
+    }
+   ],
+   "feedback_general": "La méthode consiste à caler d'abord la quantité de composé sur l'élément le plus contraignant, ici le phosphore et le potassium qui n'ont pas d'autre source, puis à compléter l'azote avec un engrais simple. On vérifie ensuite qu'aucun élément n'est apporté en excès. En pratique, le composé s'applique au semis ou avant la mise en place, tandis que l'urée se fractionne en cours de cycle pour limiter les pertes. Lorsqu'aucune combinaison ne permet de respecter exactement la recommandation, l'usage est de caler sur le phosphore et d'ajuster les autres éléments par des engrais simples.",
+   "source": "IFDC, Guide pratique de la fertilisation ; Memento de l'agronome, CIRAD-GRET."
+  },
+  {
+   "id": "B12",
+   "domaine": "Sols, fertilité & fertilisation",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un suivi montre qu'une part importante de l'azote apporté sous forme d'urée en rizière irriguée n'est pas valorisée par la culture. Quelles pratiques permettent d'améliorer l'efficience de cet azote ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Enfouir l'urée dans la couche réduite du sol plutôt que de l'épandre sur une lame d'eau stagnante.",
+     "correcte": true,
+     "feedback": "Correct. L'enfouissement place l'azote dans un horizon où l'ammoniac ne se volatilise pas."
+    },
+    {
+     "id": "b",
+     "texte": "Fractionner les apports en les calant sur les stades de forte demande de la plante, notamment la reprise du tallage et l'initiation paniculaire.",
+     "correcte": true,
+     "feedback": "Correct. Le fractionnement synchronise l'offre et la demande, ce qui réduit les pertes."
+    },
+    {
+     "id": "c",
+     "texte": "Ajuster la dose et la date à l'aide d'un outil de diagnostic de la nutrition azotée, par exemple une charte de couleur des feuilles.",
+     "correcte": true,
+     "feedback": "Correct. Le pilotage sur l'état réel de la culture évite les apports inutiles."
+    },
+    {
+     "id": "d",
+     "texte": "Gérer la lame d'eau au moment de l'apport, en évitant l'épandage sur une eau stagnante peu profonde en pleine chaleur.",
+     "correcte": true,
+     "feedback": "Correct. Les conditions au moment de l'apport pèsent lourdement sur les pertes gazeuses."
+    },
+    {
+     "id": "e",
+     "texte": "Augmenter simplement la dose totale d'urée pour compenser les pertes constatées.",
+     "correcte": false,
+     "feedback": "Incorrect. Augmenter la dose sans corriger le mode d'apport accroît proportionnellement les pertes et le coût."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre pratiques proposées sont validées."
+    }
+   ],
+   "feedback_general": "En rizière inondée, l'urée épandue en surface s'hydrolyse rapidement et l'azote ammoniacal se volatilise, d'autant plus que l'eau est chaude, peu profonde et que le pH de la lame d'eau s'élève sous l'effet de l'activité algale. L'efficience se joue donc sur quatre paramètres : la place de l'engrais dans le profil, la date de l'apport rapportée aux stades de la culture, le pilotage par un indicateur de l'état de nutrition, et les conditions hydrauliques du moment. Les formulations à libération contrôlée ou les super-granulés enfouis constituent une réponse technologique complémentaire, dont l'intérêt dépend du différentiel de prix.",
+   "source": "IRRI, Site-Specific Nutrient Management for rice ; IFDC, Urea deep placement."
+  },
+  {
+   "id": "B13",
+   "domaine": "Sols, fertilité & fertilisation",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Sur un périmètre, une parcelle ne répond plus à la fertilisation : malgré trois campagnes de doses NPK croissantes, le rendement plafonne à 40 % de celui des parcelles voisines conduites à l'identique. Constats : analyse chimique du sol normale pour N, P et K ; pH 6,4 ; profil cultural montrant un horizon compacté continu à 18 cm, d'une dizaine de centimètres d'épaisseur, avec racines coudées à l'horizontale au-dessus ; parcelle travaillée chaque année à la même profondeur avec le même outil ; ressuyage très lent après irrigation. Quelle action rétablirait le potentiel de la parcelle ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Augmenter encore la dose de NPK d'un tiers, la réponse insuffisante traduisant un besoin non couvert.",
+     "correcte": false,
+     "feedback": "Incorrect. L'analyse chimique est normale et les racines n'atteignent pas la réserve : ajouter des éléments ne les rendra pas accessibles."
+    },
+    {
+     "id": "b",
+     "texte": "Apporter un amendement calcique pour corriger le pH.",
+     "correcte": false,
+     "feedback": "Incorrect. Un pH de 6,4 ne justifie aucune correction."
+    },
+    {
+     "id": "c",
+     "texte": "Changer de variété pour une variété plus performante.",
+     "correcte": false,
+     "feedback": "Incorrect. Les parcelles voisines conduites à l'identique avec la même variété produisent normalement."
+    },
+    {
+     "id": "d",
+     "texte": "Augmenter la fréquence des irrigations, le ressuyage lent traduisant un manque d'eau disponible.",
+     "correcte": false,
+     "feedback": "Incorrect. Le ressuyage lent est un symptôme d'engorgement, pas de manque d'eau : irriguer davantage aggraverait l'asphyxie."
+    },
+    {
+     "id": "e",
+     "texte": "Apporter des oligo-éléments en pulvérisation foliaire pour lever une carence non détectée.",
+     "correcte": false,
+     "feedback": "Incorrect. Hypothèse plausible en soi, mais le profil cultural fournit une explication physique complète."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": true,
+     "feedback": "Correct. Le facteur limitant est physique : une semelle de labour qu'aucune des actions proposées ne traite."
+    },
+    {
+     "id": "f",
+     "texte": "Laisser la parcelle en jachère une campagne complète pour restaurer la fertilité.",
+     "correcte": false,
+     "feedback": "Incorrect. Une jachère courte sans intervention mécanique ne détruit pas une semelle compactée."
+    }
+   ],
+   "feedback_general": "Le profil cultural livre le diagnostic complet : horizon compacté continu à la profondeur exacte de travail répétée, racines déviées à l'horizontale, ressuyage lent. Il s'agit d'une semelle de labour, qui limite l'enracinement, l'infiltration et l'aération. Aucune correction chimique n'y remédie, car le problème n'est pas la présence des éléments mais leur inaccessibilité. La conduite correcte associe une intervention mécanique de décompactage sous la semelle, à bon état d'humidité, puis des mesures évitant sa reformation : variation des profondeurs de travail, limitation du passage d'engins sur sol humide, apports organiques et enracinement profond des cultures de rotation. Ce cas illustre une règle générale du diagnostic agronomique : ouvrir une fosse avant d'incriminer la nutrition.",
+   "source": "Manuel du profil cultural (Gautronneau & Manichon) ; FAO, Soil compaction management."
+  },
+  {
+   "id": "B14",
+   "domaine": "Sols, fertilité & fertilisation",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Un producteur enfouit 20 t/ha d'un compost jeune, encore riche en pailles reconnaissables, dont le rapport carbone sur azote est estimé à 45, juste avant le semis d'une céréale. Trois semaines plus tard, la culture est chétive et jaunissante malgré un apport normal d'azote minéral. Quelle est l'explication et la conduite correcte ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Faim d'azote : les micro-organismes décomposeurs immobilisent l'azote disponible ; il faut soit laisser maturer le compost, soit l'enfouir bien avant le semis, soit accompagner l'apport d'un supplément d'azote.",
+     "correcte": true,
+     "feedback": "Correct. Un rapport C/N élevé déclenche une immobilisation temporaire de l'azote minéral au profit de la biomasse microbienne."
+    },
+    {
+     "id": "b",
+     "texte": "Le compost a acidifié le sol, ce qui bloque l'absorption de l'azote.",
+     "correcte": false,
+     "feedback": "Incorrect. Un compost n'acidifie pas significativement le sol à cette dose et le mécanisme invoqué n'est pas celui-ci."
+    },
+    {
+     "id": "c",
+     "texte": "La dose de 20 t/ha est excessive et provoque une toxicité saline.",
+     "correcte": false,
+     "feedback": "Incorrect. Un risque salin existe pour certains effluents concentrés, mais l'énoncé pointe explicitement l'immaturité du compost."
+    },
+    {
+     "id": "d",
+     "texte": "Le compost a apporté trop d'azote, ce qui a brûlé les jeunes racines.",
+     "correcte": false,
+     "feedback": "Incorrect. Un rapport C/N de 45 signale au contraire un produit pauvre en azote relativement au carbone."
+    },
+    {
+     "id": "e",
+     "texte": "Le symptôme est sans lien avec le compost : il s'agit certainement d'une carence en fer.",
+     "correcte": false,
+     "feedback": "Incorrect. La chronologie et le contexte décrits pointent directement vers l'apport organique immature."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La faim d'azote est bien l'explication attendue."
+    }
+   ],
+   "feedback_general": "Lorsqu'un produit organique présente un rapport carbone sur azote nettement supérieur au seuil d'équilibre de la biomasse microbienne, situé autour de 20 à 25, les décomposeurs prélèvent l'azote minéral du sol pour dégrader le carbone : c'est l'immobilisation, ou faim d'azote, temporaire mais parfois sévère sur une jeune culture. Trois conduites l'évitent : composter jusqu'à maturité pour abaisser le rapport C/N, enfouir suffisamment tôt avant le semis pour que la phase d'immobilisation soit passée, ou compenser par un apport azoté supplémentaire au moment de l'enfouissement. L'azote immobilisé n'est pas perdu : il est restitué progressivement lors de la minéralisation ultérieure.",
+   "source": "FAO, Manuel de compostage à la ferme ; Memento de l'agronome, CIRAD-GRET."
+  },
+  {
+   "id": "B15",
+   "domaine": "Sols, fertilité & fertilisation",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un programme veut diffuser la microdose d'engrais en culture pluviale : de très petites quantités d'engrais appliquées directement au poquet plutôt qu'épandues à la volée. Quels arguments et conditions de réussite retenez-vous ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "La localisation au poquet augmente fortement l'efficience de l'engrais, la plante accédant à une forte concentration dans son environnement immédiat.",
+     "correcte": true,
+     "feedback": "Correct. C'est le principe même de la technique : ce n'est pas la dose qui change, c'est le placement."
+    },
+    {
+     "id": "b",
+     "texte": "Le faible coût par hectare met l'engrais à portée d'exploitations qui ne peuvent pas financer une fumure complète.",
+     "correcte": true,
+     "feedback": "Correct. L'accessibilité financière est un déterminant essentiel de l'adoption."
+    },
+    {
+     "id": "c",
+     "texte": "La technique se combine efficacement avec les aménagements de collecte d'eau, l'eau conditionnant la valorisation de l'engrais.",
+     "correcte": true,
+     "feedback": "Correct. Sans eau, l'engrais n'est pas valorisé : le couplage eau-fertilité est la clé en pluvial."
+    },
+    {
+     "id": "d",
+     "texte": "Le respect de la dose et de la distance à la graine est déterminant, un contact direct trop concentré pouvant brûler la jeune plantule.",
+     "correcte": true,
+     "feedback": "Correct. La formation à la pratique du geste conditionne le résultat : l'engrais se place à quelques centimètres de la graine."
+    },
+    {
+     "id": "e",
+     "texte": "La microdose remplace durablement les apports organiques et permet de s'en dispenser.",
+     "correcte": false,
+     "feedback": "Incorrect. Elle est un complément d'amorçage, pas une substitution à la gestion de la matière organique et du bilan minéral."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre propositions sont exactes."
+    }
+   ],
+   "feedback_general": "La microdose repose sur un déplacement de la logique : plutôt que d'augmenter la dose, on augmente la probabilité que la plante rencontre l'élément. Elle produit des gains de rendement significatifs pour un investissement très faible, ce qui la rend adoptable par des exploitations sans trésorerie. Ses conditions de réussite sont la disponibilité de l'engrais en petits conditionnements, la maîtrise du geste de placement, et surtout le couplage avec la gestion de l'eau. Sa limite est un risque d'exportation minérale progressive si elle est utilisée seule sur le long terme sans reconstitution du stock organique.",
+   "source": "ICRISAT, Fertilizer microdosing in the Sahel ; IFDC, Programmes de microdose en Afrique de l'Ouest."
+  },
+  {
+   "id": "B16",
+   "domaine": "Sols, fertilité & fertilisation",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Dans un système où toutes les pailles de riz sont exportées de la parcelle et où seule une fumure azoto-phosphatée est appliquée depuis huit ans, quelles conséquences et quelles corrections anticipez-vous ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Un appauvrissement progressif en potassium, cet élément étant très largement contenu dans les pailles plutôt que dans le grain.",
+     "correcte": true,
+     "feedback": "Correct. Exporter les pailles revient à exporter l'essentiel du potassium prélevé par la culture."
+    },
+    {
+     "id": "b",
+     "texte": "L'apparition de symptômes de carence potassique et une sensibilité accrue à la verse et à certaines maladies.",
+     "correcte": true,
+     "feedback": "Correct. Le potassium joue sur la rigidité des tissus et sur la résistance aux stress."
+    },
+    {
+     "id": "c",
+     "texte": "La nécessité de réintroduire une fertilisation potassique, ou de restituer une part des pailles à la parcelle.",
+     "correcte": true,
+     "feedback": "Correct. Les deux voies se valent techniquement ; le choix dépend de la concurrence d'usage sur les pailles."
+    },
+    {
+     "id": "d",
+     "texte": "Un appauvrissement en silice, également exportée par les pailles, dont le déficit accroît la sensibilité aux ravageurs et aux maladies chez le riz.",
+     "correcte": true,
+     "feedback": "Correct. Le riz est une plante fortement accumulatrice de silice, et son déficit est un facteur reconnu de fragilité."
+    },
+    {
+     "id": "e",
+     "texte": "Un enrichissement du sol en matière organique, les racines restant en place suffisant à compenser l'export des pailles.",
+     "correcte": false,
+     "feedback": "Incorrect. Les racines ne compensent pas l'export de la biomasse aérienne : le bilan reste déficitaire."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre conséquences proposées sont exactes."
+    }
+   ],
+   "feedback_general": "Le raisonnement à conduire est celui du bilan : ce qui sort de la parcelle doit être compensé par ce qui y entre. Le grain exporte surtout de l'azote et du phosphore, la paille surtout du potassium et de la silice. Une fumure limitée à N et P dans un système où la paille est intégralement exportée creuse donc mécaniquement un déficit en potassium, invisible pendant quelques années tant que le stock du sol est mobilisé, puis brutalement révélé par des symptômes et par un plafonnement des rendements. La correction passe par la restitution partielle des pailles, l'apport d'un engrais potassique, ou le recyclage par le passage à l'animal.",
+   "source": "IRRI, Nutrient management for rice ; FAO, Bilans minéraux des systèmes de culture."
+  },
+  {
+   "id": "B17",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Vous dimensionnez la prise d'eau d'un périmètre. Le besoin brut de pointe est de 12 mm par jour, et la station ne peut fonctionner que 20 heures par jour. Quel débit spécifique continu faut-il retenir, exprimé en litres par seconde et par hectare ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Environ 1,67 l/s/ha.",
+     "correcte": true,
+     "feedback": "Correct. 12 mm/j = 120 m³/ha/j = 120 000 l ; réparti sur 20 × 3 600 = 72 000 s, cela donne 1,67 l/s/ha."
+    },
+    {
+     "id": "b",
+     "texte": "Environ 1,39 l/s/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est le débit obtenu en supposant un fonctionnement continu sur 24 heures."
+    },
+    {
+     "id": "c",
+     "texte": "Environ 0,60 l/s/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. Une erreur d'un facteur deux s'est glissée dans la conversion du volume."
+    },
+    {
+     "id": "d",
+     "texte": "Environ 12 l/s/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. La lame d'eau en millimètres a été confondue avec un débit."
+    },
+    {
+     "id": "e",
+     "texte": "Environ 3,33 l/s/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. Ce résultat correspondrait à un fonctionnement de 10 heures par jour."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La valeur de 1,67 l/s/ha est exacte."
+    }
+   ],
+   "feedback_general": "La conversion clé est qu'un millimètre de lame d'eau correspond à 10 m³ par hectare. Le débit spécifique se calcule en rapportant le volume brut journalier à la durée réelle de fonctionnement, et non aux 24 heures : c'est une erreur fréquente, qui conduit à sous-dimensionner la station d'environ 17 % dans le cas présent. Le débit total à la prise s'obtient ensuite en multipliant par la surface dominée, avec une marge pour les pertes du réseau non déjà comptées dans l'efficience et pour l'extension future du périmètre.",
+   "source": "FAO Irrigation and Drainage Paper 56 ; Memento de l'agronome, CIRAD-GRET."
+  },
+  {
+   "id": "B18",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Un secteur de goutte-à-goutte est équipé de goutteurs de 2 l/h, espacés de 0,50 m sur des rampes distantes de 1,00 m. La dose brute à appliquer est de 8 mm. Quelle durée d'irrigation faut-il programmer ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "2 heures.",
+     "correcte": true,
+     "feedback": "Correct. Densité de 2 goutteurs par m², soit 4 l/h/m² = 4 mm/h ; 8 mm / 4 mm/h = 2 heures."
+    },
+    {
+     "id": "b",
+     "texte": "4 heures.",
+     "correcte": false,
+     "feedback": "Incorrect. Ce résultat suppose un seul goutteur par mètre carré."
+    },
+    {
+     "id": "c",
+     "texte": "1 heure.",
+     "correcte": false,
+     "feedback": "Incorrect. Ce résultat suppose une pluviométrie de 8 mm/h, soit quatre goutteurs par mètre carré."
+    },
+    {
+     "id": "d",
+     "texte": "8 heures.",
+     "correcte": false,
+     "feedback": "Incorrect. La dose en millimètres a été assimilée à un nombre d'heures."
+    },
+    {
+     "id": "e",
+     "texte": "30 minutes.",
+     "correcte": false,
+     "feedback": "Incorrect. Ne correspond à aucune étape cohérente du calcul."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La durée de 2 heures est exacte."
+    }
+   ],
+   "feedback_general": "La pluviométrie horaire d'un réseau localisé se calcule à partir du débit unitaire du goutteur et de la surface qu'il dessert : débit divisé par le produit de l'espacement sur la rampe et de l'espacement entre rampes. Ici, chaque goutteur couvre 0,50 m², d'où 4 l/h/m², soit 4 mm/h puisqu'un litre par mètre carré équivaut à un millimètre. La durée s'obtient en divisant la dose brute par cette pluviométrie. Deux vérifications s'imposent ensuite : que la pluviométrie n'excède pas la vitesse d'infiltration du sol, et que le temps calculé reste compatible avec le nombre de secteurs à irriguer dans la journée.",
+   "source": "FAO Irrigation and Drainage Paper 24 ; ASABE, Design of microirrigation systems."
+  },
+  {
+   "id": "B19",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 1,
+   "type": "multiple",
+   "enonce": "Les canaux d'un périmètre sont progressivement envahis par une végétation aquatique dense qui réduit fortement les débits et allonge les tours d'eau. Quelles mesures de gestion recommandez-vous ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Programmer et budgétiser un entretien périodique, faucardage et curage, dans le plan de gestion du périmètre plutôt qu'en intervention d'urgence.",
+     "correcte": true,
+     "feedback": "Correct. L'entretien programmé et financé est la seule réponse durable ; l'urgence coûte toujours plus cher."
+    },
+    {
+     "id": "b",
+     "texte": "Organiser l'entretien avec l'association des usagers de l'eau, avec une contribution assise sur la redevance.",
+     "correcte": true,
+     "feedback": "Correct. Sans mécanisme de financement pérenne et sans responsabilité claire, l'entretien s'interrompt dès la fin du projet."
+    },
+    {
+     "id": "c",
+     "texte": "Traiter les canaux à l'herbicide total, la solution la plus rapide et la moins coûteuse.",
+     "correcte": false,
+     "feedback": "Incorrect. Un herbicide en milieu aquatique contamine l'eau d'irrigation et le milieu, et n'est pas homologué pour cet usage."
+    },
+    {
+     "id": "d",
+     "texte": "Prévoir dès la conception des ouvrages facilitant l'entretien : accès aux berges, revêtements sur les tronçons critiques, ouvrages de vidange.",
+     "correcte": true,
+     "feedback": "Correct. L'entretenabilité se conçoit avant la construction, pas après."
+    },
+    {
+     "id": "e",
+     "texte": "Valoriser la biomasse retirée, par exemple en compost ou en matériau, afin de créer une incitation économique à l'entretien.",
+     "correcte": true,
+     "feedback": "Correct. Transformer une charge en ressource améliore nettement la régularité de l'entretien."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre mesures proposées sont pertinentes."
+    }
+   ],
+   "feedback_general": "L'envahissement des canaux par la végétation aquatique est un problème de gestion avant d'être un problème technique. La rugosité accrue réduit le débit transporté, ce qui allonge les tours d'eau, dégrade le service et alimente les conflits d'usage. Les plans d'eau permanents créés par le réseau favorisent aussi les vecteurs de maladies. Le traitement associe donc quatre volets : entretien programmé et financé, responsabilité confiée à une organisation d'usagers dotée de ressources, conception facilitant l'entretien, et valorisation de la biomasse retirée. Le recours aux herbicides en milieu aquatique est exclu.",
+   "source": "FAO, Gestion des plantes aquatiques envahissantes dans les périmètres irrigués ; ICID, Operation and maintenance guidelines."
+  },
+  {
+   "id": "B20",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Une station de pompage sur le fleuve, en service depuis quatre ans, ne délivre plus que 60 % de son débit nominal. Constats : niveau du fleuve en étiage, plus bas de 1,8 m que la cote de projet ; crépine partiellement ensablée ; manomètre de refoulement indiquant une pression supérieure à la valeur de projet ; conduite de refoulement fortement entartrée sur les tronçons ouverts à l'inspection ; roue de la pompe présentant des piqûres d'usure ; bruit de gravier signalé par l'opérateur pendant le fonctionnement. Quelle intervention rétablirait le débit nominal ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Remplacer la roue de la pompe, dont l'usure explique la perte de débit.",
+     "correcte": false,
+     "feedback": "Incorrect. La roue est effectivement usée, mais les piqûres sont la conséquence de la cavitation, elle-même causée par les conditions d'aspiration."
+    },
+    {
+     "id": "b",
+     "texte": "Nettoyer la crépine, seule cause d'une restriction à l'aspiration.",
+     "correcte": false,
+     "feedback": "Incorrect. Nécessaire, mais insuffisant : la baisse du plan d'eau et l'entartrage du refoulement subsisteraient."
+    },
+    {
+     "id": "c",
+     "texte": "Augmenter la vitesse de rotation du moteur pour compenser la perte de débit.",
+     "correcte": false,
+     "feedback": "Incorrect. On aggraverait la cavitation et la sollicitation mécanique, sans traiter aucune cause."
+    },
+    {
+     "id": "d",
+     "texte": "Remplacer la conduite de refoulement entartrée par une conduite neuve de même diamètre.",
+     "correcte": false,
+     "feedback": "Incorrect. Cela traite une cause sur trois et laisse entier le problème d'aspiration en étiage."
+    },
+    {
+     "id": "e",
+     "texte": "Prolonger la conduite d'aspiration vers le lit mineur du fleuve.",
+     "correcte": false,
+     "feedback": "Incorrect. Allonger l'aspiration dégrade encore la NPSH disponible et aggraverait la cavitation."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": true,
+     "feedback": "Correct. Trois causes indépendantes se cumulent : conditions d'aspiration dégradées avec cavitation, obstruction à l'aspiration, et pertes de charge accrues au refoulement."
+    },
+    {
+     "id": "f",
+     "texte": "Réduire le diamètre de la conduite de refoulement pour augmenter la vitesse d'écoulement.",
+     "correcte": false,
+     "feedback": "Incorrect. Réduire le diamètre augmente les pertes de charge et diminue encore le débit."
+    }
+   ],
+   "feedback_general": "Les indices se lisent sur les deux côtés de la pompe. À l'aspiration : baisse du plan d'eau de 1,8 m sous la cote de projet, crépine ensablée, bruit de gravier et piqûres sur la roue, faisceau typique d'une cavitation par insuffisance de charge nette absolue disponible. Au refoulement : pression supérieure à la valeur de projet et conduite entartrée, signature d'une augmentation des pertes de charge qui déplace le point de fonctionnement vers un débit plus faible. Le rétablissement suppose donc un ensemble d'actions : rétablir les conditions d'aspiration, en abaissant la pompe ou en révisant la conception de la prise, nettoyer et protéger la crépine, décaper ou remplacer la conduite, puis seulement remplacer la roue. Traiter la roue seule reviendrait à réparer le symptôme et à voir le dommage se reproduire.",
+   "source": "FAO Irrigation and Drainage Paper 43 ; Hydraulic Institute, Pump intake design standards."
+  },
+  {
+   "id": "B21",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Un test d'uniformité réalisé sur un réseau d'aspersion donne un coefficient d'uniformité de Christiansen de 62 %, alors que la valeur attendue est supérieure à 84 %. Les mesures ont été prises un après-midi venté. Quelle démarche est la plus appropriée ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Refaire le test en période peu ventée, puis, si le résultat reste médiocre, vérifier successivement la pression aux asperseurs, l'usure des buses et l'écartement du dispositif.",
+     "correcte": true,
+     "feedback": "Correct. On élimine d'abord la cause conjoncturelle, puis on remonte la chaîne des causes structurelles dans l'ordre."
+    },
+    {
+     "id": "b",
+     "texte": "Conclure immédiatement au sous-dimensionnement du réseau et le remplacer.",
+     "correcte": false,
+     "feedback": "Incorrect. Décision lourde prise sur un test réalisé dans des conditions non valides."
+    },
+    {
+     "id": "c",
+     "texte": "Augmenter la durée d'arrosage pour compenser le manque d'uniformité.",
+     "correcte": false,
+     "feedback": "Incorrect. Allonger la durée applique davantage d'eau partout mais ne corrige pas la répartition : les zones sur-arrosées le sont davantage encore."
+    },
+    {
+     "id": "d",
+     "texte": "Réduire la pression de service pour limiter la dérive des gouttelettes par le vent.",
+     "correcte": false,
+     "feedback": "Incorrect. Une pression insuffisante dégrade la pulvérisation et l'uniformité au lieu de les améliorer."
+    },
+    {
+     "id": "e",
+     "texte": "Ignorer le résultat, ce coefficient n'ayant qu'une valeur théorique.",
+     "correcte": false,
+     "feedback": "Incorrect. L'uniformité conditionne directement la dose réellement reçue par les zones les moins arrosées et donc le rendement."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première démarche est celle attendue."
+    }
+   ],
+   "feedback_general": "Un test d'uniformité n'est valide que dans des conditions de vent faible, et en aspersion la sensibilité au vent est forte : c'est pourquoi les essais se conduisent tôt le matin ou en fin de journée. Une fois cette cause écartée, l'investigation suit la chaîne hydraulique : pression aux points extrêmes du réseau, état et calibre des buses, écartement effectif comparé au dimensionnement, dénivelés non compensés. L'enjeu pratique est direct : à faible uniformité, l'irrigant doit sur-arroser l'ensemble pour que les zones les moins bien servies reçoivent leur dose, ce qui gaspille l'eau et lessive les éléments fertilisants.",
+   "source": "ASABE S436, Test procedure for sprinkler irrigation ; FAO Irrigation and Drainage Paper 45."
+  },
+  {
+   "id": "B22",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "La gestion de l'eau d'un périmètre est transférée à une association d'usagers. Quelles conditions déterminent la viabilité de ce transfert ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Une redevance couvrant réellement les charges d'exploitation, d'entretien et de renouvellement, avec un taux de recouvrement suffisant.",
+     "correcte": true,
+     "feedback": "Correct. Une redevance qui ne couvre que l'énergie condamne le réseau à moyen terme."
+    },
+    {
+     "id": "b",
+     "texte": "Des règles de partage de l'eau explicites, connues de tous, et un dispositif d'arbitrage des conflits accepté.",
+     "correcte": true,
+     "feedback": "Correct. Le tour d'eau est autant une règle sociale qu'un calcul hydraulique."
+    },
+    {
+     "id": "c",
+     "texte": "Un état des ouvrages remis en état au moment du transfert, l'association ne pouvant assumer un passif technique accumulé.",
+     "correcte": true,
+     "feedback": "Correct. Transférer un réseau dégradé revient à transférer une dette : c'est une cause d'échec classique."
+    },
+    {
+     "id": "d",
+     "texte": "Des compétences de gestion effectivement présentes ou construites : comptabilité, planification de l'entretien, relation avec les fournisseurs.",
+     "correcte": true,
+     "feedback": "Correct. Le transfert de responsabilité sans transfert de compétences ne fonctionne pas."
+    },
+    {
+     "id": "e",
+     "texte": "Un maintien du principe de gratuité de l'eau, l'irrigation étant un service public.",
+     "correcte": false,
+     "feedback": "Incorrect. La gratuité prive l'association de la ressource nécessaire à l'entretien et conduit à la dégradation du réseau."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre conditions proposées sont exactes."
+    }
+   ],
+   "feedback_general": "Le transfert de gestion aux usagers échoue lorsqu'il est conçu comme un simple désengagement. Quatre conditions le rendent viable : une base financière suffisante, avec une redevance calculée sur le coût réel du service et un recouvrement organisé ; des règles d'allocation de l'eau claires et légitimes ; un patrimoine remis en état au moment du transfert ; et des capacités de gestion réellement construites. Un cinquième facteur pèse lourd en pratique : la sécurité juridique du statut de l'association et de ses droits sur l'eau et sur les ouvrages.",
+   "source": "Banque mondiale, Irrigation Management Transfer ; FAO, Participatory irrigation management."
+  },
+  {
+   "id": "B23",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un projet équipe des maraîchers de pompes solaires photovoltaïques au fil du soleil, sans batteries. Quelles précautions techniques doivent être prises en compte à la conception ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Dimensionner sur le mois le plus contraignant, en croisant besoin en eau maximal et ensoleillement disponible, et non sur une moyenne annuelle.",
+     "correcte": true,
+     "feedback": "Correct. Le dimensionnement sur moyenne annuelle produit systématiquement un déficit en période de pointe."
+    },
+    {
+     "id": "b",
+     "texte": "Prévoir un stockage d'eau plutôt qu'un stockage d'énergie, un réservoir étant beaucoup moins coûteux et plus durable qu'un parc de batteries.",
+     "correcte": true,
+     "feedback": "Correct. Stocker l'eau plutôt que l'électricité est le principe de conception dominant en pompage solaire."
+    },
+    {
+     "id": "c",
+     "texte": "Assurer la protection de la ressource par une limitation des volumes prélevés, le coût marginal de l'eau pompée devenant quasi nul.",
+     "correcte": true,
+     "feedback": "Correct. Le risque de surexploitation des nappes est un effet pervers bien identifié du pompage solaire."
+    },
+    {
+     "id": "d",
+     "texte": "Organiser la maintenance et la disponibilité des pièces, ainsi que le nettoyage régulier des modules exposés à la poussière et au sable.",
+     "correcte": true,
+     "feedback": "Correct. L'empoussièrement peut faire perdre une part importante de la production ; la maintenance est le principal facteur d'abandon."
+    },
+    {
+     "id": "e",
+     "texte": "Considérer que l'absence de coût de carburant rend inutile toute analyse économique du projet.",
+     "correcte": false,
+     "feedback": "Incorrect. L'investissement initial est élevé et doit être amorti : l'analyse économique reste indispensable."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre précautions proposées sont exactes."
+    }
+   ],
+   "feedback_general": "Le pompage solaire supprime le coût variable de l'énergie mais déplace les contraintes. À la conception, le dimensionnement doit être calé sur le mois critique, avec un stockage d'eau plutôt que d'énergie. À l'usage, la quasi-gratuité du pompage supprime le frein économique au prélèvement, ce qui rend nécessaire un encadrement des volumes lorsque la ressource est une nappe. Enfin la durabilité dépend entièrement de l'organisation de la maintenance, du nettoyage des modules et de la disponibilité locale des pièces, notamment pour l'onduleur ou le variateur, qui est le composant le plus fragile de la chaîne.",
+   "source": "FAO, Solar-powered irrigation systems (SPIS) toolbox ; GIZ/FAO, Guide de dimensionnement du pompage solaire."
+  },
+  {
+   "id": "B24",
+   "domaine": "Irrigation, drainage & génie rural",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Vous calculez la fraction lessivante nécessaire pour maintenir la salinité du sol sous le seuil de tolérance d'une culture. L'eau d'irrigation a une conductivité de 1,2 dS/m, et le seuil de conductivité de l'extrait de pâte saturée admissible pour la culture est de 4,0 dS/m. En appliquant la relation usuelle FL = CEeau / (5 × CEseuil − CEeau), quelle valeur retenez-vous ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Environ 6,4 %.",
+     "correcte": true,
+     "feedback": "Correct. FL = 1,2 / (5 × 4,0 − 1,2) = 1,2 / 18,8 = 0,064, soit 6,4 %."
+    },
+    {
+     "id": "b",
+     "texte": "Environ 30 %.",
+     "correcte": false,
+     "feedback": "Incorrect. Le facteur 5 au dénominateur a été omis (1,2 / 4,0)."
+    },
+    {
+     "id": "c",
+     "texte": "Environ 6,0 %.",
+     "correcte": false,
+     "feedback": "Incorrect. La soustraction de la conductivité de l'eau au dénominateur a été oubliée (1,2 / 20)."
+    },
+    {
+     "id": "d",
+     "texte": "Environ 15 %.",
+     "correcte": false,
+     "feedback": "Incorrect. Ne correspond à aucune application correcte de la relation."
+    },
+    {
+     "id": "e",
+     "texte": "Environ 0,64 %.",
+     "correcte": false,
+     "feedback": "Incorrect. Erreur d'un facteur dix dans la conversion en pourcentage."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La valeur d'environ 6,4 % est exacte."
+    }
+   ],
+   "feedback_general": "La fraction lessivante est la part du volume appliqué qui doit percoler sous la zone racinaire pour évacuer les sels apportés par l'eau d'irrigation. Le besoin brut se calcule ensuite en divisant le besoin net par le complément à un de la fraction lessivante : ici, un besoin net de 100 mm exigerait environ 107 mm. Deux conditions rendent le calcul opérationnel : la percolation doit pouvoir sortir du profil, ce qui suppose un drainage fonctionnel, et l'uniformité d'application doit être suffisante, faute de quoi la fraction moyenne calculée masque des zones insuffisamment lessivées. Le seuil de tolérance retenu dépend de l'espèce et du niveau de perte de rendement accepté.",
+   "source": "FAO Irrigation and Drainage Paper 29 (Ayers & Westcot) ; Rhoades, Leaching requirement concepts."
+  },
+  {
+   "id": "B25",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un périmètre rizicole subit des pertes importantes dues aux oiseaux granivores, qui se concentrent sur les parcelles arrivant à maturité en décalé par rapport au reste du périmètre. Quelles mesures de gestion sont pertinentes ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Grouper les semis à l'échelle du périmètre afin que les parcelles arrivent à maturité simultanément et diluent la pression sur une grande surface.",
+     "correcte": true,
+     "feedback": "Correct. Le groupage des calendriers est la mesure collective la plus efficace : les parcelles isolées concentrent toute la pression."
+    },
+    {
+     "id": "b",
+     "texte": "Organiser un gardiennage effectif aux heures critiques, tôt le matin et en fin de journée, avec des dispositifs d'effarouchement variés et déplacés régulièrement.",
+     "correcte": true,
+     "feedback": "Correct. L'effarouchement ne fonctionne que s'il est renouvelé : les oiseaux s'habituent très vite à un dispositif fixe."
+    },
+    {
+     "id": "c",
+     "texte": "Localiser et signaler les dortoirs et colonies de reproduction aux services compétents, la gestion des populations relevant d'une action coordonnée.",
+     "correcte": true,
+     "feedback": "Correct. L'action sur les dortoirs relève d'un dispositif national, pas d'initiatives individuelles."
+    },
+    {
+     "id": "d",
+     "texte": "Répandre des appâts empoisonnés non homologués autour des parcelles.",
+     "correcte": false,
+     "feedback": "Incorrect. Pratique interdite et dangereuse, qui tue des espèces non cibles, contamine le milieu et expose les populations humaines et le bétail."
+    },
+    {
+     "id": "e",
+     "texte": "Choisir, lorsque c'est possible, des variétés moins attractives et éviter les parcelles isolées à proximité des ligneux servant de perchoirs.",
+     "correcte": true,
+     "feedback": "Correct. La configuration de la parcelle et son environnement pèsent fortement sur le niveau de dégâts."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre mesures proposées sont pertinentes."
+    }
+   ],
+   "feedback_general": "Les dégâts d'oiseaux granivores sont d'abord un problème d'échelle : une parcelle isolée en maturité précoce ou tardive concentre la pression de tout un secteur. Le levier le plus puissant est donc collectif, par le groupage des calendriers culturaux. Viennent ensuite les mesures de protection directe, dont l'efficacité repose sur la variation et le renouvellement des dispositifs, et la gestion des populations à l'échelle nationale, qui suppose la localisation des dortoirs et des colonies. L'usage d'appâts toxiques non homologués est à proscrire absolument : il touche massivement des espèces non cibles et présente un risque sanitaire direct.",
+   "source": "FAO, Gestion des oiseaux granivores en Afrique ; CILSS, Lutte contre les déprédateurs des cultures."
+  },
+  {
+   "id": "B26",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Sur un périmètre, un herbicide utilisé seul depuis plusieurs années contrôle de moins en moins bien une graminée adventice, alors que la dose et les conditions d'application n'ont pas changé et que les autres espèces restent bien maîtrisées. Quelles mesures de gestion de la résistance proposez-vous ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Alterner et associer des matières actives appartenant à des modes d'action différents, en se référant à leur classification officielle.",
+     "correcte": true,
+     "feedback": "Correct. La diversité des modes d'action est le principe central de toute stratégie anti-résistance."
+    },
+    {
+     "id": "b",
+     "texte": "Réintroduire des leviers non chimiques : rotation, faux-semis, gestion de la lame d'eau, désherbage mécanique ou manuel.",
+     "correcte": true,
+     "feedback": "Correct. La résistance se gère par la diversification des pressions de sélection, pas seulement par le changement de produit."
+    },
+    {
+     "id": "c",
+     "texte": "Empêcher la grenaison des survivants pour éviter l'alimentation du stock semencier par des individus résistants.",
+     "correcte": true,
+     "feedback": "Correct. Chaque survivant qui monte à graine transmet la résistance : l'élimination des échappées est décisive."
+    },
+    {
+     "id": "d",
+     "texte": "Augmenter la dose du produit habituel de 50 %, la résistance étant relative.",
+     "correcte": false,
+     "feedback": "Incorrect. La surdose renforce la pression de sélection, augmente le coût et les résidus, sans restaurer l'efficacité durablement."
+    },
+    {
+     "id": "e",
+     "texte": "Utiliser des semences certifiées et nettoyer le matériel pour limiter l'introduction et la dissémination des populations résistantes.",
+     "correcte": true,
+     "feedback": "Correct. La dissémination par les semences et les machines est une voie majeure de propagation de la résistance."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre mesures proposées sont validées."
+    }
+   ],
+   "feedback_general": "Le tableau décrit est caractéristique d'une résistance installée : perte d'efficacité progressive sur une espèce précise, alors que le spectre reste maîtrisé sur les autres et que les conditions d'application sont inchangées. La réponse ne consiste pas à changer de produit dans la même famille, ce qui reviendrait à conserver le même mode d'action, mais à diversifier les pressions de sélection : alternance et association de modes d'action distincts, réintroduction de leviers agronomiques et mécaniques, élimination des survivants avant grenaison, et maîtrise des voies d'introduction. Une confirmation par un test de résistance en laboratoire est utile avant d'engager une stratégie coûteuse.",
+   "source": "HRAC, Classification des modes d'action des herbicides et stratégies anti-résistance ; FAO, Gestion intégrée des adventices."
+  },
+  {
+   "id": "B27",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Un producteur applique un herbicide foliaire systémique sur une parcelle enherbée et n'obtient aucun résultat. Enquête : produit homologué pour l'usage, non périmé, acheté en emballage scellé ; dose respectée ; adventices au stade avancé, plus de 25 cm et début de floraison ; eau de bouillie très trouble, prélevée directement dans un canal chargé de limon, avec un pH mesuré à 9,1 ; traitement effectué à 14 h par 42 °C, sur des plantes visiblement flétries ; buse à jet plat usée non remplacée depuis deux saisons. Quelle correction rendrait le traitement efficace ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Doubler la dose lors du prochain passage, l'échec traduisant un sous-dosage réel.",
+     "correcte": false,
+     "feedback": "Incorrect. La dose était respectée et l'échec s'explique par d'autres facteurs : doubler serait coûteux, illégal et inefficace."
+    },
+    {
+     "id": "b",
+     "texte": "Changer de matière active, celle-ci étant manifestement inadaptée à la flore présente.",
+     "correcte": false,
+     "feedback": "Incorrect. Le produit est homologué pour l'usage : rien n'indique une inadéquation au spectre."
+    },
+    {
+     "id": "c",
+     "texte": "Remplacer la buse usée, seule cause identifiable de mauvaise répartition.",
+     "correcte": false,
+     "feedback": "Incorrect. La buse usée contribue à l'échec, mais quatre autres facteurs restent entiers."
+    },
+    {
+     "id": "d",
+     "texte": "Traiter à un stade plus avancé encore, la plante étant alors plus réceptive.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est l'inverse : la sensibilité aux herbicides foliaires décroît avec l'âge et la floraison."
+    },
+    {
+     "id": "e",
+     "texte": "Ajouter simplement un adjuvant mouillant à la bouillie, ce qui compensera l'ensemble des difficultés.",
+     "correcte": false,
+     "feedback": "Incorrect. Un adjuvant améliore l'étalement, mais ne corrige ni le pH de l'eau, ni la turbidité, ni le stade, ni les conditions climatiques."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": true,
+     "feedback": "Correct. Cinq facteurs indépendants ont concouru à l'échec ; aucune action isolée ne le corrige."
+    },
+    {
+     "id": "f",
+     "texte": "Appliquer le produit sur sol sec avant la levée des adventices.",
+     "correcte": false,
+     "feedback": "Incorrect. Il s'agit d'un herbicide foliaire systémique, qui exige un feuillage développé pour être absorbé."
+    }
+   ],
+   "feedback_general": "L'énoncé neutralise d'abord les hypothèses commodes : produit conforme, dose respectée. Cinq causes techniques subsistent et se cumulent. Le stade avancé des adventices réduit la sensibilité et la translocation. La turbidité de l'eau adsorbe certaines matières actives sur les particules d'argile, et un pH de 9,1 provoque leur hydrolyse alcaline dans la cuve. Une température de 42 °C accélère l'évaporation des gouttelettes avant absorption. Le flétrissement des plantes traduit un stress hydrique qui referme les stomates et bloque la circulation de sève, donc la translocation du produit systémique. Enfin, une buse usée délivre un débit supérieur et une répartition dégradée. La conduite correcte associe : traitement au stade jeune, eau claire dont le pH est corrigé si nécessaire, application aux heures fraîches sur des plantes non stressées, remplacement des buses et contrôle du débit du pulvérisateur.",
+   "source": "FAO, Bonnes pratiques d'application des pesticides ; Bulletin technique sur la qualité de l'eau de bouillie, HRAC."
+  },
+  {
+   "id": "B28",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Vous réglez un pulvérisateur à dos. La buse débite 0,80 l/min, la largeur de travail effective est de 0,50 m et l'opérateur avance à 1,0 m/s de façon régulière. Quel volume de bouillie sera appliqué par hectare ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Environ 267 l/ha.",
+     "correcte": true,
+     "feedback": "Correct. En une minute, l'opérateur traite 0,50 × 60 = 30 m² et applique 0,80 l, soit 0,0267 l/m², donc 267 l/ha."
+    },
+    {
+     "id": "b",
+     "texte": "Environ 160 l/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. Ne correspond à aucune application correcte du calcul."
+    },
+    {
+     "id": "c",
+     "texte": "Environ 480 l/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. La largeur de travail a probablement été omise dans le calcul de la surface."
+    },
+    {
+     "id": "d",
+     "texte": "Environ 800 l/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. Confusion entre le débit de la buse et le volume par hectare."
+    },
+    {
+     "id": "e",
+     "texte": "Environ 133 l/ha.",
+     "correcte": false,
+     "feedback": "Incorrect. La surface traitée par minute a été doublée par erreur."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La valeur d'environ 267 l/ha est exacte."
+    }
+   ],
+   "feedback_general": "Le volume par hectare résulte de trois paramètres seulement : débit de la buse, largeur de travail et vitesse d'avancement. Le contrôle pratique consiste à mesurer le débit réel en recueillant l'eau pendant une minute, à mesurer la largeur effectivement couverte, et à chronométrer l'opérateur sur une distance connue. La dose de produit se calcule ensuite à partir du volume par hectare, et non l'inverse. Deux erreurs classiques sont à éviter : régler la concentration de la bouillie sans connaître le volume par hectare, ce qui rend la dose réelle inconnue, et négliger la dérive de la vitesse d'avancement d'un opérateur fatigué, qui modifie directement la dose appliquée.",
+   "source": "FAO, Guidelines on good practice for ground application of pesticides ; CILSS, Formation des applicateurs."
+  },
+  {
+   "id": "B29",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un service souhaite introduire davantage de biopesticides et de lutte biologique dans ses programmes de protection. Quelles affirmations sont exactes ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Un biopesticide reste un produit phytopharmaceutique soumis à homologation, avec des conditions d'emploi et un mode d'action à respecter.",
+     "correcte": true,
+     "feedback": "Correct. L'origine biologique ne dispense ni d'homologation, ni de précautions d'emploi."
+    },
+    {
+     "id": "b",
+     "texte": "Les préparations à base de champignons entomopathogènes agissent plus lentement que les insecticides chimiques, ce qui suppose une intervention plus précoce.",
+     "correcte": true,
+     "feedback": "Correct. Le délai d'action est la principale contrainte opérationnelle et doit être anticipé dans le calendrier d'intervention."
+    },
+    {
+     "id": "c",
+     "texte": "Leur conservation exige souvent des conditions strictes de température et d'humidité, la matière active étant vivante.",
+     "correcte": true,
+     "feedback": "Correct. Une rupture de chaîne logistique détruit l'efficacité du produit avant même son application."
+    },
+    {
+     "id": "d",
+     "texte": "Leur sélectivité élevée préserve mieux les auxiliaires, ce qui en fait un outil adapté aux programmes de lutte intégrée et aux zones sensibles.",
+     "correcte": true,
+     "feedback": "Correct. C'est leur principal avantage comparatif, notamment près des points d'eau et des zones protégées."
+    },
+    {
+     "id": "e",
+     "texte": "Étant d'origine naturelle, ils ne présentent aucun risque pour l'applicateur et peuvent être manipulés sans protection.",
+     "correcte": false,
+     "feedback": "Incorrect. Certains présentent des risques d'irritation ou d'allergie ; l'équipement de protection reste requis."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre affirmations proposées sont exactes."
+    }
+   ],
+   "feedback_general": "Les biopesticides ne sont pas des substituts directs des produits chimiques : ils imposent une autre logique d'utilisation. Leur action plus lente exige une surveillance et une intervention précoces sur les stades sensibles du ravageur ; leur nature vivante impose une chaîne logistique maîtrisée ; leur efficacité dépend étroitement des conditions de température et d'humidité au moment de l'application. En contrepartie, leur sélectivité et leur profil toxicologique favorable en font des outils privilégiés dans les programmes de lutte intégrée, dans les zones à enjeu environnemental et dans les productions destinées à des marchés exigeants en matière de résidus.",
+   "source": "FAO, Biopesticides in integrated pest management ; Comité sahélien des pesticides, procédures d'homologation."
+  },
+  {
+   "id": "B30",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Des plants de tomate flétrissent brutalement en pleine journée, sans jaunissement préalable, et meurent en quelques jours. La section de la tige à la base montre un brunissement du système vasculaire ; plongée dans un verre d'eau claire, elle laisse s'échapper un filament blanchâtre. Les plants atteints forment des taches qui s'étendent le long des raies d'irrigation. Quel diagnostic et quelle conduite retenez-vous ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Flétrissement bactérien : arracher et détruire les plants atteints, éviter le passage de l'eau d'irrigation des zones malades vers les zones saines, désinfecter les outils, et engager une rotation longue avec des espèces non hôtes.",
+     "correcte": true,
+     "feedback": "Correct. Le filament bactérien dans l'eau et la propagation le long des raies signent une bactériose transmise par le sol et l'eau."
+    },
+    {
+     "id": "b",
+     "texte": "Fusariose : appliquer un fongicide systémique en arrosage au pied.",
+     "correcte": false,
+     "feedback": "Incorrect. La fusariose provoque un jaunissement progressif souvent unilatéral, et ne donne pas d'exsudat bactérien dans l'eau."
+    },
+    {
+     "id": "c",
+     "texte": "Stress hydrique : augmenter la fréquence des irrigations.",
+     "correcte": false,
+     "feedback": "Incorrect. Le brunissement vasculaire et l'exsudat excluent une simple contrainte hydrique, et arroser davantage propagerait la maladie."
+    },
+    {
+     "id": "d",
+     "texte": "Attaque de nématodes : appliquer un nématicide au sol.",
+     "correcte": false,
+     "feedback": "Incorrect. Les nématodes provoquent des galles racinaires et un dépérissement progressif, non un flétrissement brutal avec exsudat."
+    },
+    {
+     "id": "e",
+     "texte": "Carence en calcium : appliquer un apport foliaire calcique.",
+     "correcte": false,
+     "feedback": "Incorrect. La carence calcique se manifeste par la nécrose apicale des fruits, pas par un flétrissement vasculaire."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Le flétrissement bactérien est bien le diagnostic attendu."
+    }
+   ],
+   "feedback_general": "Le test du verre d'eau est un outil de diagnostic de terrain simple et discriminant : la sortie d'un filament blanchâtre depuis une section de tige indique la présence d'un exsudat bactérien, ce qui écarte les flétrissements d'origine fongique. La distribution en taches le long des raies confirme la transmission par l'eau et le sol. La maladie ne se traite pas curativement : la gestion est prophylactique et repose sur l'assainissement, la maîtrise de la circulation de l'eau entre parcelles, l'hygiène des outils et des plants, le greffage sur porte-greffe résistant lorsqu'il est disponible, et une rotation longue excluant les solanacées.",
+   "source": "AVRDC/FAO, Bacterial wilt of tomato — diagnostic and management ; CIRAD, Protection des cultures maraîchères tropicales."
+  },
+  {
+   "id": "B31",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un inventaire révèle, dans un magasin du service agricole, un stock de pesticides périmés et un volume important d'emballages vides entreposés à côté de sacs d'engrais et de semences. Quelles dispositions s'imposent ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Séparer physiquement les produits phytosanitaires des semences, des engrais et des denrées, dans un local dédié, ventilé, fermé à clé et signalé.",
+     "correcte": true,
+     "feedback": "Correct. La séparation des stockages est une exigence de base, souvent négligée."
+    },
+    {
+     "id": "b",
+     "texte": "Inventorier et isoler les produits périmés en attendant une filière d'élimination agréée, sans les enfouir ni les brûler sur place.",
+     "correcte": true,
+     "feedback": "Correct. L'enfouissement ou le brûlage sauvage contaminent durablement sols et nappes."
+    },
+    {
+     "id": "c",
+     "texte": "Appliquer le rinçage triple des emballages vides au moment de l'utilisation, avec récupération de l'eau de rinçage dans la bouillie, puis perforation et stockage sécurisé avant élimination.",
+     "correcte": true,
+     "feedback": "Correct. Le rinçage triple avec réintégration de l'eau dans la cuve est la procédure de référence."
+    },
+    {
+     "id": "d",
+     "texte": "Interdire formellement la réutilisation des emballages vides pour transporter ou stocker de l'eau ou des aliments.",
+     "correcte": true,
+     "feedback": "Correct. Cette réutilisation est une cause récurrente d'intoxications graves, notamment chez les enfants."
+    },
+    {
+     "id": "e",
+     "texte": "Distribuer les produits périmés aux producteurs à titre gracieux afin d'éviter le gaspillage.",
+     "correcte": false,
+     "feedback": "Incorrect. Un produit périmé peut avoir une efficacité dégradée et une toxicité modifiée : sa distribution est interdite et dangereuse."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre dispositions proposées sont exactes."
+    }
+   ],
+   "feedback_general": "La gestion du cycle de vie des pesticides ne s'arrête pas à l'application. Les stocks obsolètes constituent un passif environnemental et sanitaire qui s'aggrave avec le temps, les emballages se corrodant et les produits se dégradant. Les principes sont établis : prévenir l'accumulation par une gestion prévisionnelle des commandes au plus près des besoins, stocker de manière séparée et sécurisée, inventorier et isoler les produits obsolètes, recourir à une filière d'élimination agréée plutôt qu'à une destruction locale improvisée, et appliquer systématiquement le rinçage triple des emballages, dont la réutilisation domestique doit être formellement proscrite.",
+   "source": "FAO/OMS, Code de conduite sur la gestion des pesticides ; FAO, Directives sur la gestion des stocks de pesticides obsolètes."
+  },
+  {
+   "id": "B32",
+   "domaine": "Protection des végétaux & réglementation phytosanitaire",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Un conseiller propose de remplacer les traitements calendaires par des interventions déclenchées sur seuil. Un producteur objecte que le seuil est une notion théorique et que « dès qu'on voit un ravageur, il faut traiter ». Quelle est la formulation techniquement correcte de la notion de seuil ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Le seuil d'intervention est le niveau d'infestation à partir duquel il faut agir pour éviter que la population n'atteigne le niveau où les dégâts évités dépasseraient tout juste le coût du traitement ; il se situe donc en deçà du seuil de nuisibilité économique et dépend du prix du produit, du coût de l'intervention et du stade de la culture.",
+     "correcte": true,
+     "feedback": "Correct. Le seuil d'intervention anticipe le seuil de nuisibilité économique, et les deux sont variables selon le contexte économique et phénologique."
+    },
+    {
+     "id": "b",
+     "texte": "Le seuil est une valeur fixe, propre à chaque ravageur, valable en tout lieu et en toute campagne.",
+     "correcte": false,
+     "feedback": "Incorrect. Un seuil dépend du prix de vente du produit, du coût du traitement et du stade de la culture : il n'est pas une constante."
+    },
+    {
+     "id": "c",
+     "texte": "Le seuil correspond à la première observation d'un individu du ravageur sur la parcelle.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est précisément la conception que la notion de seuil vise à remplacer : la présence n'implique pas la nuisibilité."
+    },
+    {
+     "id": "d",
+     "texte": "Le seuil correspond au niveau d'infestation à partir duquel les dégâts deviennent visibles à l'œil nu.",
+     "correcte": false,
+     "feedback": "Incorrect. Les dégâts visibles sont souvent déjà irréversibles ; le seuil est fondé sur un calcul économique, pas sur la perception."
+    },
+    {
+     "id": "e",
+     "texte": "Le seuil est la dose de produit en dessous de laquelle le traitement est inefficace.",
+     "correcte": false,
+     "feedback": "Incorrect. Confusion entre le seuil d'intervention et la dose homologuée."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première formulation est correcte et complète."
+    }
+   ],
+   "feedback_general": "Deux notions doivent être distinguées. Le seuil de nuisibilité économique est le niveau d'infestation pour lequel la perte de récolte évitée équivaut au coût de l'intervention ; il varie donc avec le prix du produit récolté et le coût du traitement. Le seuil d'intervention lui est inférieur, car il faut agir avant que la population n'atteigne le premier, en tenant compte du délai d'action du traitement et de la dynamique de la population. Ces seuils supposent un dispositif d'observation fiable : protocole d'échantillonnage défini, fréquence de passage régulière, et enregistrement des comptages. C'est ce dispositif, plus que le chiffre lui-même, qui fait la différence entre la protection raisonnée et le traitement calendaire.",
+   "source": "FAO, Principes de la gestion intégrée des ravageurs ; Stern et al., concept de seuil économique."
+  },
+  {
+   "id": "B33",
+   "domaine": "Semences, variétés & multiplication",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Un lot de semences affiche au bulletin d'analyse une faculté germinative de 92 %, mesurée en laboratoire dans les conditions normalisées. Semé au champ dans un sol frais mais tassé, il donne un taux de levée de 55 %. Le producteur conteste le résultat du laboratoire. Quelle explication technique lui donnez-vous ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Les deux mesures ne portent pas sur la même chose : la faculté germinative est mesurée en conditions optimales, alors que la levée au champ dépend aussi de la vigueur du lot et des conditions du lit de semence ; un test de vigueur est l'outil adapté pour anticiper ce comportement.",
+     "correcte": true,
+     "feedback": "Correct. Un lot peut germer parfaitement en boîte de Petri et lever médiocrement dans un sol contraignant : c'est la définition même de la vigueur."
+    },
+    {
+     "id": "b",
+     "texte": "Le laboratoire a commis une erreur : les deux valeurs devraient coïncider.",
+     "correcte": false,
+     "feedback": "Incorrect. Aucun laboratoire ne prétend prédire la levée au champ à partir du seul test de germination."
+    },
+    {
+     "id": "c",
+     "texte": "La faculté germinative se dégrade en quelques jours entre l'analyse et le semis.",
+     "correcte": false,
+     "feedback": "Incorrect. La dégradation est progressive sur des mois, dans des conditions de conservation médiocres."
+    },
+    {
+     "id": "d",
+     "texte": "L'écart provient nécessairement d'une attaque de ravageurs du sol.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est une hypothèse possible, mais l'énoncé pointe un sol tassé et ne mentionne aucun ravageur."
+    },
+    {
+     "id": "e",
+     "texte": "La faculté germinative annoncée est en réalité une pureté spécifique.",
+     "correcte": false,
+     "feedback": "Incorrect. Ce sont deux paramètres distincts, tous deux mentionnés séparément sur un bulletin d'analyse."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première explication est exacte."
+    }
+   ],
+   "feedback_general": "Le test de germination normalisé mesure le potentiel du lot dans des conditions optimales de température, d'humidité et de substrat : il répond à la question de savoir si la semence est vivante. La vigueur mesure sa capacité à lever dans des conditions défavorables, sol froid, tassé, croûté ou sec, et se teste par des protocoles spécifiques comme le vieillissement accéléré ou l'essai en sol froid. Un lot ancien, mal séché ou mécaniquement endommagé peut conserver une bonne faculté germinative tout en ayant perdu sa vigueur. En pratique, la marge de sécurité est prise au moment du calcul de la dose de semis et, lorsque les conditions de semis sont contraignantes, par la préparation soignée du lit de semence.",
+   "source": "ISTA, Règles internationales pour les essais de semences ; ISTA, Handbook of Vigour Test Methods."
+  },
+  {
+   "id": "B34",
+   "domaine": "Semences, variétés & multiplication",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Un maraîcher a obtenu d'excellents résultats avec un hybride F1 de tomate. Il récolte les graines de ses meilleurs fruits pour ressemer la campagne suivante et obtient une culture très hétérogène, aux fruits de forme et de calibre variables, avec une productivité nettement inférieure. Quelle explication est correcte ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "La descendance d'un hybride F1 disjoint en génération F2 : l'uniformité et la vigueur hybride ne se transmettent pas, et il faut racheter de la semence hybride à chaque campagne.",
+     "correcte": true,
+     "feedback": "Correct. La ségrégation en F2 est la conséquence directe du mode d'obtention de l'hybride."
+    },
+    {
+     "id": "b",
+     "texte": "Les graines ont été mal extraites et mal séchées, ce qui explique intégralement l'hétérogénéité observée.",
+     "correcte": false,
+     "feedback": "Incorrect. Un défaut de conditionnement affecte la germination et la vigueur, non la forme et le calibre des fruits."
+    },
+    {
+     "id": "c",
+     "texte": "La variété a dégénéré à cause du climat local en une seule campagne.",
+     "correcte": false,
+     "feedback": "Incorrect. Une variété ne dégénère pas en une génération sous l'effet du climat ; le phénomène observé est génétique."
+    },
+    {
+     "id": "d",
+     "texte": "Les fruits sélectionnés n'étaient pas assez mûrs au moment de l'extraction des graines.",
+     "correcte": false,
+     "feedback": "Incorrect. Cela affecterait la qualité germinative, pas l'hétérogénéité génétique de la descendance."
+    },
+    {
+     "id": "e",
+     "texte": "Le sol a transmis une maladie qui a modifié les caractères de la plante.",
+     "correcte": false,
+     "feedback": "Incorrect. Une maladie ne modifie pas les caractères héréditaires transmis à la descendance."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La disjonction en F2 est bien l'explication attendue."
+    }
+   ],
+   "feedback_general": "Un hybride F1 résulte du croisement de deux lignées parentales homozygotes ; la génération obtenue est uniforme et bénéficie de la vigueur hybride. En autofécondant cette F1, on obtient une génération F2 où les caractères se recombinent et ségrégent, d'où l'hétérogénéité et la perte de performance observées. Ce n'est ni un défaut du lot ni un accident cultural, mais une conséquence prévisible du mode d'obtention. Le conseil au producteur consiste à expliciter l'arbitrage : le rachat annuel de semence hybride a un coût, mais il est compensé par l'uniformité, les résistances incorporées et la productivité. Pour les variétés à pollinisation libre, en revanche, une autoproduction de semences bien conduite reste possible.",
+   "source": "FAO, Principes d'amélioration des plantes ; AVRDC, Tomato seed production."
+  },
+  {
+   "id": "B35",
+   "domaine": "Semences, variétés & multiplication",
+   "difficulte": 3,
+   "type": "multiple",
+   "enonce": "Un obtenteur souhaite faire inscrire une nouvelle variété de riz au catalogue national avant sa commercialisation. Quelles étapes et exigences sont normalement requises ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Démontrer que la variété est distincte des variétés déjà connues, homogène dans ses caractères et stable au fil des générations.",
+     "correcte": true,
+     "feedback": "Correct. Distinction, homogénéité et stabilité constituent le socle de tout examen d'inscription."
+    },
+    {
+     "id": "b",
+     "texte": "Faire évaluer la valeur agronomique et technologique de la variété par des essais multilocaux conduits sur plusieurs campagnes.",
+     "correcte": true,
+     "feedback": "Correct. L'inscription au catalogue suppose de démontrer un intérêt réel dans les conditions du pays, pas seulement une identité distincte."
+    },
+    {
+     "id": "c",
+     "texte": "Fournir une description officielle de la variété et un échantillon de référence conservé, permettant les contrôles ultérieurs d'identité.",
+     "correcte": true,
+     "feedback": "Correct. L'échantillon de référence est la pièce qui permet de trancher tout litige d'identité variétale."
+    },
+    {
+     "id": "d",
+     "texte": "Disposer d'un dispositif de maintenance de la variété assurant la production de semences de souche conformes à la description.",
+     "correcte": true,
+     "feedback": "Correct. Sans maintenance organisée, la variété dérive et le schéma semencier s'effondre en quelques générations."
+    },
+    {
+     "id": "e",
+     "texte": "Il suffit que la variété ait déjà été inscrite dans un autre pays pour être automatiquement commercialisable localement.",
+     "correcte": false,
+     "feedback": "Incorrect. Une inscription étrangère peut faciliter la procédure, mais ne dispense pas d'évaluation locale ni de décision nationale."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre exigences proposées sont normalement requises."
+    }
+   ],
+   "feedback_general": "L'inscription au catalogue repose sur deux examens complémentaires. Le premier vérifie l'identité de la variété par les critères de distinction, homogénéité et stabilité, et aboutit à une description officielle accompagnée d'un échantillon de référence. Le second évalue l'intérêt agronomique et technologique, par des essais conduits en plusieurs lieux et sur plusieurs campagnes, ce qui permet d'apprécier la variété dans la diversité réelle des conditions de production. S'y ajoute l'obligation de maintenance, qui garantit la fourniture continue de semences conformes. Cette architecture protège à la fois l'agriculteur, qui achète ce qui est annoncé, et l'obtenteur, dont les droits ne peuvent s'exercer que sur une variété identifiable.",
+   "source": "UPOV, Principes directeurs d'examen DHS ; OCDE, Systèmes de certification des semences ; FAO, Cadres semenciers nationaux."
+  },
+  {
+   "id": "B36",
+   "domaine": "Semences, variétés & multiplication",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un lot de semences a été traité avec un produit de protection avant livraison. Quelles précautions et informations doivent accompagner ce lot ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Une coloration nette du grain traité, destinée à le distinguer sans ambiguïté d'un grain destiné à la consommation.",
+     "correcte": true,
+     "feedback": "Correct. La coloration est une mesure de sécurité essentielle contre le détournement alimentaire."
+    },
+    {
+     "id": "b",
+     "texte": "Un étiquetage indiquant le produit utilisé, les précautions d'emploi et l'interdiction formelle de consommer les semences ou de les donner au bétail.",
+     "correcte": true,
+     "feedback": "Correct. L'information doit accompagner le lot jusqu'à l'utilisateur final."
+    },
+    {
+     "id": "c",
+     "texte": "Le port d'équipements de protection lors de la manipulation, de l'ensachage et du semis.",
+     "correcte": true,
+     "feedback": "Correct. L'exposition à la poussière de traitement lors du semis est une voie de contamination réelle."
+    },
+    {
+     "id": "d",
+     "texte": "Une gestion sécurisée des excédents et des emballages, sans réemploi des sacs pour des denrées.",
+     "correcte": true,
+     "feedback": "Correct. Le réemploi des sacs de semences traitées est une cause classique de contamination alimentaire."
+    },
+    {
+     "id": "e",
+     "texte": "L'autorisation de consommer les semences traitées invendues en fin de campagne, après lavage soigneux à l'eau.",
+     "correcte": false,
+     "feedback": "Incorrect. Le lavage ne supprime pas le produit incorporé à l'enrobage : cette pratique a provoqué des intoxications collectives graves."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre précautions proposées sont exactes."
+    }
+   ],
+   "feedback_general": "Le traitement des semences protège efficacement la culture à sa phase la plus vulnérable, pour de très faibles quantités de matière active à l'hectare. Son risque principal n'est pas agronomique mais alimentaire : des semences traitées consommées ou données au bétail ont causé des intoxications massives dans plusieurs pays. Les garde-fous sont donc la coloration obligatoire, un étiquetage explicite, la protection des manipulateurs, et la sécurisation des excédents et des emballages. Le message le plus important à faire passer sur le terrain est simple : une semence traitée n'est plus un aliment, quel que soit le traitement de lavage appliqué.",
+   "source": "FAO/OMS, Code de conduite sur la gestion des pesticides ; FAO, Guidelines on seed treatment."
+  },
+  {
+   "id": "B37",
+   "domaine": "Semences, variétés & multiplication",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Un programme national doit produire 200 tonnes de semences certifiées R1 de riz. Le rendement attendu en parcelle de multiplication est de 4 t/ha de semences conformes après tri, et la dose de semis retenue est de 80 kg/ha. Quelle quantité de semences de base faut-il prévoir ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "4 tonnes.",
+     "correcte": true,
+     "feedback": "Correct. 200 / 4 = 50 ha à emblaver ; 50 × 80 kg = 4 000 kg, soit 4 tonnes de semences de base."
+    },
+    {
+     "id": "b",
+     "texte": "16 tonnes.",
+     "correcte": false,
+     "feedback": "Incorrect. Cette valeur suppose un rendement de multiplication de 1 t/ha."
+    },
+    {
+     "id": "c",
+     "texte": "2 tonnes.",
+     "correcte": false,
+     "feedback": "Incorrect. La surface à emblaver a été divisée par deux sans justification."
+    },
+    {
+     "id": "d",
+     "texte": "50 tonnes.",
+     "correcte": false,
+     "feedback": "Incorrect. Confusion entre la surface en hectares et une quantité en tonnes."
+    },
+    {
+     "id": "e",
+     "texte": "200 kilogrammes.",
+     "correcte": false,
+     "feedback": "Incorrect. Erreur d'un facteur vingt dans le calcul de la surface ou de la dose."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La valeur de 4 tonnes est exacte."
+    }
+   ],
+   "feedback_general": "La planification semencière se conduit à rebours, de l'objectif de diffusion vers l'amont de la filiation. On divise l'objectif en semences certifiées par le rendement de multiplication pour obtenir la surface à emblaver, puis on multiplie par la dose de semis pour obtenir le besoin en semences de l'étage supérieur. Le même raisonnement se répète d'un étage à l'autre, jusqu'à la semence de souche. Deux ajustements sont indispensables en pratique : une marge pour les parcelles déclassées à l'inspection en végétation, et l'anticipation de plusieurs campagnes, la reconstitution d'un étage amont ne pouvant pas se faire dans l'année.",
+   "source": "FAO, Planification des programmes semenciers nationaux ; OCDE, Systèmes de certification des semences."
+  },
+  {
+   "id": "B38",
+   "domaine": "Post-récolte, qualité & sécurité sanitaire",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Un magasin de stockage neuf, en parpaings avec toiture en tôle sans plafond ni isolation, reçoit 300 tonnes de paddy. Deux mois plus tard, apparaissent des foyers de grains moisis et agglomérés, concentrés dans les sacs du haut des piles et contre les murs extérieurs, avec une odeur d'échauffement. Constats : paddy engrangé à 15,5 % d'humidité ; sacs empilés jusqu'au contact de la charpente et directement contre les murs, sans palettes ; aucune mesure de température ni d'humidité depuis la mise en stock ; magasin fermé en permanence. Quelle action aurait évité ce désordre ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Traiter le stock avec un insecticide de stockage dès la mise en magasin.",
+     "correcte": false,
+     "feedback": "Incorrect. Le problème décrit est fongique et thermique, non entomologique."
+    },
+    {
+     "id": "b",
+     "texte": "Ventiler en permanence le magasin en laissant les ouvertures ouvertes jour et nuit.",
+     "correcte": false,
+     "feedback": "Incorrect. Une ventilation non maîtrisée fait entrer l'air humide nocturne et peut aggraver la reprise d'humidité."
+    },
+    {
+     "id": "c",
+     "texte": "Utiliser des sacs en plastique étanches plutôt que des sacs tissés.",
+     "correcte": false,
+     "feedback": "Incorrect. Fermer hermétiquement un grain à 15,5 % d'humidité enferme l'eau et accélère l'échauffement et la moisissure."
+    },
+    {
+     "id": "d",
+     "texte": "Réduire la hauteur des piles de deux rangs pour limiter la pression sur les sacs du bas.",
+     "correcte": false,
+     "feedback": "Incorrect. Les dégâts sont concentrés en haut des piles et contre les murs : la pression mécanique n'est pas en cause."
+    },
+    {
+     "id": "e",
+     "texte": "Retourner les sacs une fois par mois pour homogénéiser le stock.",
+     "correcte": false,
+     "feedback": "Incorrect. Le brassage ne corrige ni l'humidité initiale, ni les échanges thermiques avec la toiture et les murs."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": true,
+     "feedback": "Correct. Trois causes se cumulent : humidité initiale trop élevée, disposition favorisant la condensation, et absence totale de surveillance."
+    },
+    {
+     "id": "f",
+     "texte": "Réduire la durée de stockage à un mois maximum.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est renoncer à la fonction même du magasin, sans corriger aucune des causes."
+    }
+   ],
+   "feedback_general": "La localisation des dégâts livre le diagnostic : haut des piles sous une tôle qui chauffe le jour et se refroidit fortement la nuit, et contact direct avec des murs extérieurs soumis au même cycle. Ces écarts de température provoquent des migrations d'humidité et de la condensation dans les zones froides, où l'eau se concentre et déclenche le développement fongique puis l'échauffement. L'humidité de mise en stock, à 15,5 %, était par ailleurs supérieure au seuil de sécurité usuel de 13 à 14 % pour une conservation longue. La prévention repose donc sur trois familles de mesures : sécher le grain sous le seuil avant engrangement, disposer le stock correctement, sur palettes, à distance des murs et de la toiture, avec des allées de circulation, et surveiller activement la température et l'humidité des piles pour détecter tout foyer avant qu'il ne s'étende. Un plafond ou une isolation sous tôle est le complément le plus efficace côté bâtiment.",
+   "source": "FAO, Manuel de stockage des céréales ; IRRI, Rice Knowledge Bank — Grain storage."
+  },
+  {
+   "id": "B39",
+   "domaine": "Post-récolte, qualité & sécurité sanitaire",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Une coopérative réceptionne 1 000 kg de paddy à 22 % d'humidité et le sèche jusqu'à 14 %. En négligeant les pertes mécaniques, quelle sera la masse du lot après séchage ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Environ 907 kg.",
+     "correcte": true,
+     "feedback": "Correct. La matière sèche vaut 1 000 × 0,78 = 780 kg ; à 14 % d'humidité, la masse totale est 780 / 0,86 ≈ 907 kg."
+    },
+    {
+     "id": "b",
+     "texte": "Exactement 920 kg.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est le résultat d'une soustraction directe des pourcentages, qui ignore que l'eau retirée modifie la base de calcul."
+    },
+    {
+     "id": "c",
+     "texte": "Environ 860 kg.",
+     "correcte": false,
+     "feedback": "Incorrect. Ce résultat suppose à tort que la masse finale correspond au complément du taux d'humidité final."
+    },
+    {
+     "id": "d",
+     "texte": "Environ 780 kg.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est la matière sèche pure, obtenue seulement si l'on séchait à 0 % d'humidité."
+    },
+    {
+     "id": "e",
+     "texte": "Environ 1 000 kg, la masse ne variant pas.",
+     "correcte": false,
+     "feedback": "Incorrect. Le séchage retire de l'eau, donc de la masse."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La valeur d'environ 907 kg est exacte."
+    }
+   ],
+   "feedback_general": "Le raisonnement correct passe toujours par la matière sèche, seule grandeur conservée pendant le séchage. On calcule la matière sèche du lot initial, puis on la rapporte au complément du taux d'humidité visé. L'erreur fréquente consiste à soustraire directement les taux d'humidité, ce qui donne ici 920 kg au lieu de 907 et surestime le rendement de 13 kg par tonne. Cette différence n'est pas anecdotique : elle porte sur la base des transactions commerciales, et c'est pourquoi les achats de grain se font à un taux d'humidité de référence avec réfaction, formule qui traduit en prix la quantité d'eau vendue.",
+   "source": "FAO, Manuel de séchage et de stockage des grains ; IRRI, Grain moisture management."
+  },
+  {
+   "id": "B40",
+   "domaine": "Post-récolte, qualité & sécurité sanitaire",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un projet envisage de développer l'étuvage du riz au niveau d'unités féminines de transformation. Quelles affirmations sur ce procédé sont exactes ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "L'étuvage améliore le rendement à l'usinage en réduisant le taux de brisures, le grain étant durci par la gélatinisation de l'amidon.",
+     "correcte": true,
+     "feedback": "Correct. C'est l'un des avantages économiques les mieux établis du procédé."
+    },
+    {
+     "id": "b",
+     "texte": "Il améliore la valeur nutritionnelle du grain usiné, une partie des vitamines et minéraux du son migrant vers l'albumen.",
+     "correcte": true,
+     "feedback": "Correct. La migration de micronutriments vers l'intérieur du grain est un effet documenté de l'étuvage."
+    },
+    {
+     "id": "c",
+     "texte": "Il modifie les caractéristiques culinaires et l'aspect du riz, ce qui suppose que le marché visé accepte ce type de produit.",
+     "correcte": true,
+     "feedback": "Correct. L'acceptabilité par le consommateur est le déterminant commercial du succès de ces unités."
+    },
+    {
+     "id": "d",
+     "texte": "Mal maîtrisé, il expose à des défauts de qualité et à des risques sanitaires si le trempage est prolongé dans une eau non renouvelée.",
+     "correcte": true,
+     "feedback": "Correct. La maîtrise des durées et de la qualité de l'eau de trempage est un point critique du procédé."
+    },
+    {
+     "id": "e",
+     "texte": "Il permet d'usiner sans dommage un paddy quel que soit son état, y compris un paddy déjà fissuré par un mauvais séchage.",
+     "correcte": false,
+     "feedback": "Incorrect. L'étuvage limite la casse mais ne répare pas des grains déjà fissurés avant traitement."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre affirmations proposées sont exactes."
+    }
+   ],
+   "feedback_general": "L'étuvage combine trempage, traitement à la vapeur et séchage avant usinage. Ses avantages sont réels : moins de brisures donc un meilleur rendement à l'usinage, une valeur nutritionnelle améliorée, une meilleure conservation. Ses contraintes doivent être posées avec la même clarté : besoin en énergie et en eau, pénibilité du travail, exigence de maîtrise du procédé, et surtout acceptabilité par le marché visé, les caractéristiques culinaires et l'aspect du grain étant modifiés. Un projet réussi combine donc l'équipement, la formation aux durées et températures, l'accès à l'eau propre et au combustible, et une étude de la demande locale.",
+   "source": "AfricaRice, Rice parboiling technologies in West Africa ; FAO, Transformation post-récolte du riz."
+  },
+  {
+   "id": "B41",
+   "domaine": "Post-récolte, qualité & sécurité sanitaire",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Une coopérative oasienne veut valoriser sa production de dattes au-delà de la vente en vrac sur le marché local. Quelles actions techniques améliorent la qualité et la valeur du produit ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Récolter au stade de maturité approprié à la destination du produit et trier par calibre et par catégorie de qualité.",
+     "correcte": true,
+     "feedback": "Correct. Le tri et le calibrage transforment un lot hétérogène en plusieurs produits valorisables distinctement."
+    },
+    {
+     "id": "b",
+     "texte": "Appliquer un traitement de désinsectisation validé, par le froid ou par un procédé thermique maîtrisé, contre les ravageurs des dattes stockées.",
+     "correcte": true,
+     "feedback": "Correct. Les infestations en stockage sont le premier facteur de déclassement des lots de dattes."
+    },
+    {
+     "id": "c",
+     "texte": "Maîtriser la teneur en eau et conditionner en emballages propres et adaptés, dans un local frais protégé de l'humidité.",
+     "correcte": true,
+     "feedback": "Correct. Trop sèches, les dattes durcissent ; trop humides, elles fermentent et moisissent."
+    },
+    {
+     "id": "d",
+     "texte": "Réduire l'exposition des fruits aux sources de contamination pendant la récolte et le séchage, en évitant le contact direct avec le sol.",
+     "correcte": true,
+     "feedback": "Correct. La contamination microbiologique se joue essentiellement au moment de la récolte et du séchage."
+    },
+    {
+     "id": "e",
+     "texte": "Réhydrater systématiquement les lots durcis en les trempant dans l'eau du puits avant la vente.",
+     "correcte": false,
+     "feedback": "Incorrect. Une réhydratation non maîtrisée avec une eau non contrôlée crée un risque microbiologique majeur et raccourcit la conservation."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre actions proposées sont pertinentes."
+    }
+   ],
+   "feedback_general": "La valorisation d'une production fruitière traditionnelle passe rarement par un équipement lourd. Elle repose d'abord sur des gestes maîtrisés : récolte au bon stade, protection contre les contaminations pendant la récolte et le séchage, tri et calibrage créant plusieurs gammes de produits, traitement de désinsectisation validé, maîtrise de la teneur en eau et conditionnement adapté. Ces étapes permettent ensuite d'envisager la segmentation commerciale, la vente hors saison grâce à une conservation maîtrisée, et éventuellement des produits transformés comme la pâte ou le sirop, qui valorisent les catégories inférieures.",
+   "source": "FAO, Date palm products and post-harvest handling ; Codex Alimentarius, norme pour les dattes."
+  },
+  {
+   "id": "B42",
+   "domaine": "Post-récolte, qualité & sécurité sanitaire",
+   "difficulte": 3,
+   "type": "multiple",
+   "enonce": "Une petite unité de transformation de légumes met en place une démarche d'analyse des dangers et de maîtrise des points critiques. Quelles affirmations sont correctes sur cette démarche ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Elle suppose des programmes prérequis déjà en place : hygiène du personnel, nettoyage et désinfection, lutte contre les nuisibles, qualité de l'eau, maintenance.",
+     "correcte": true,
+     "feedback": "Correct. Sans ces prérequis, la démarche ne tient pas : elle n'est pas conçue pour compenser une hygiène générale défaillante."
+    },
+    {
+     "id": "b",
+     "texte": "Un point critique se définit par le fait qu'une maîtrise à cette étape est indispensable pour éliminer un danger ou le ramener à un niveau acceptable, et qu'aucune étape ultérieure ne permettra de le faire.",
+     "correcte": true,
+     "feedback": "Correct. C'est le critère qui distingue un point critique d'un simple point d'attention."
+    },
+    {
+     "id": "c",
+     "texte": "Chaque point critique doit être assorti d'une limite critique mesurable, d'une surveillance, d'actions correctives définies et d'un enregistrement.",
+     "correcte": true,
+     "feedback": "Correct. Sans limite mesurable ni enregistrement, la maîtrise n'est ni vérifiable ni démontrable."
+    },
+    {
+     "id": "d",
+     "texte": "La démarche doit être révisée à chaque modification du procédé, des matières premières ou des équipements.",
+     "correcte": true,
+     "feedback": "Correct. Un plan figé devient rapidement obsolète et donne une fausse assurance."
+    },
+    {
+     "id": "e",
+     "texte": "Multiplier les points critiques renforce la sécurité du produit : il vaut mieux en retenir le plus grand nombre possible.",
+     "correcte": false,
+     "feedback": "Incorrect. Trop de points critiques dilue la surveillance et rend le dispositif inapplicable : on retient ceux qui sont réellement déterminants."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre affirmations proposées sont exactes."
+    }
+   ],
+   "feedback_general": "La démarche procède en séquence : constitution de l'équipe, description du produit et de son usage attendu, diagramme des opérations vérifié sur le terrain, analyse des dangers biologiques, chimiques et physiques, identification des points réellement déterminants, fixation de limites critiques mesurables, surveillance, actions correctives, vérification et documentation. Deux erreurs de mise en œuvre sont fréquentes dans les petites unités : bâtir le plan sans avoir d'abord assuré les prérequis d'hygiène, et retenir un nombre excessif de points critiques, ce qui produit un système théorique que personne n'applique. Un dispositif simple, tenu et enregistré, vaut mieux qu'un dispositif exhaustif abandonné.",
+   "source": "Codex Alimentarius, Principes généraux d'hygiène alimentaire et système HACCP ; FAO, Guide HACCP pour les petites entreprises."
+  },
+  {
+   "id": "B43",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Un investissement d'aménagement coûte 100 000 MRU la première année et génère ensuite un flux net constant de 30 000 MRU par an pendant 5 ans. Le taux d'actualisation retenu est de 10 %, et le facteur d'actualisation cumulé correspondant sur 5 ans vaut 3,791. Quelle est la valeur actuelle nette de ce projet ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Environ +13 700 MRU.",
+     "correcte": true,
+     "feedback": "Correct. 30 000 × 3,791 = 113 730 ; moins l'investissement de 100 000, la VAN vaut environ +13 730 MRU."
+    },
+    {
+     "id": "b",
+     "texte": "Environ +50 000 MRU.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est la somme non actualisée des flux moins l'investissement : l'actualisation a été ignorée."
+    },
+    {
+     "id": "c",
+     "texte": "Environ −13 700 MRU.",
+     "correcte": false,
+     "feedback": "Incorrect. Erreur de signe : les flux actualisés dépassent l'investissement, la VAN est positive."
+    },
+    {
+     "id": "d",
+     "texte": "Environ +113 700 MRU.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est la valeur actuelle des flux, avant déduction de l'investissement initial."
+    },
+    {
+     "id": "e",
+     "texte": "Environ +3 000 MRU.",
+     "correcte": false,
+     "feedback": "Incorrect. Ne correspond à aucune étape cohérente du calcul."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La valeur d'environ +13 700 MRU est exacte."
+    }
+   ],
+   "feedback_general": "La valeur actuelle nette est la somme des flux futurs actualisés diminuée de l'investissement initial. Une VAN positive signifie que le projet rémunère le capital au-delà du taux d'actualisation retenu, et qu'il crée donc de la valeur à ce taux. La marge est ici étroite : une hausse du taux d'actualisation, un décalage de la mise en service ou une baisse des flux annuels feraient rapidement basculer la VAN en territoire négatif. C'est pourquoi une analyse de sensibilité, et le calcul du seuil de basculement sur les principales variables, accompagnent toujours ce type de résultat.",
+   "source": "Gittinger, Economic Analysis of Agricultural Projects ; Banque mondiale, Economic Analysis of Investment Operations."
+  },
+  {
+   "id": "B44",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Un projet d'aménagement est évalué à la fois sous l'angle financier et sous l'angle économique. Quelle affirmation décrit correctement la différence entre les deux analyses ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "L'analyse financière raisonne du point de vue de l'agent, avec les prix effectivement payés et reçus, tandis que l'analyse économique raisonne du point de vue de la collectivité, en retirant les transferts que sont les taxes et subventions et en valorisant biens et services à des prix de référence reflétant leur valeur pour l'économie.",
+     "correcte": true,
+     "feedback": "Correct. Point de vue et système de prix sont les deux différences fondamentales entre les deux analyses."
+    },
+    {
+     "id": "b",
+     "texte": "L'analyse économique est simplement une analyse financière conduite sur une durée plus longue.",
+     "correcte": false,
+     "feedback": "Incorrect. La différence porte sur le point de vue et le système de prix, non sur l'horizon temporel."
+    },
+    {
+     "id": "c",
+     "texte": "L'analyse financière intègre les effets environnementaux, que l'analyse économique ignore.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est l'inverse : les externalités relèvent par nature de l'analyse économique."
+    },
+    {
+     "id": "d",
+     "texte": "Les deux analyses donnent nécessairement le même classement des variantes d'un projet.",
+     "correcte": false,
+     "feedback": "Incorrect. Elles peuvent diverger précisément lorsque subventions, taxes ou prix administrés déforment les prix de marché."
+    },
+    {
+     "id": "e",
+     "texte": "L'analyse économique utilise les mêmes prix que l'analyse financière, mais un taux d'actualisation plus élevé.",
+     "correcte": false,
+     "feedback": "Incorrect. Le système de prix diffère, et le taux d'actualisation économique est généralement distinct sans être nécessairement plus élevé."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La première affirmation est exacte."
+    }
+   ],
+   "feedback_general": "L'analyse financière répond à la question de savoir si le projet est viable pour ceux qui le portent : elle utilise les prix réellement pratiqués, intègre subventions, taxes et charges financières, et conditionne l'adhésion des producteurs. L'analyse économique répond à une autre question : le projet améliore-t-il le bien-être collectif. Elle élimine les transferts, qui déplacent des ressources sans en créer, valorise les biens et services à des prix de référence, et intègre les effets externes, positifs ou négatifs. Les deux analyses sont complémentaires et leur divergence est riche d'enseignements : un projet économiquement justifié mais financièrement non rentable pour l'agriculteur signale généralement un besoin d'ajustement des incitations.",
+   "source": "Gittinger, Economic Analysis of Agricultural Projects ; Banque mondiale, Cost-Benefit Analysis Guidance."
+  },
+  {
+   "id": "B45",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 3,
+   "type": "unique",
+   "enonce": "Un projet de vulgarisation revendique une hausse de 25 % du rendement chez ses bénéficiaires et souhaite l'attribuer à son intervention. Les données disponibles sont : les rendements des bénéficiaires avant et après le projet ; une liste de producteurs non bénéficiaires de la même zone, qui ont eux-mêmes refusé d'adhérer au projet ; et deux campagnes agricoles dont la seconde a été nettement plus pluvieuse. Quelle méthode d'analyse permettrait d'attribuer valablement l'effet au projet ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Comparer les rendements des bénéficiaires avant et après le projet et attribuer l'écart à l'intervention.",
+     "correcte": false,
+     "feedback": "Incorrect. La seconde campagne a été plus pluvieuse : la comparaison avant-après confond l'effet du projet et l'effet du climat."
+    },
+    {
+     "id": "b",
+     "texte": "Comparer, après le projet, les rendements des bénéficiaires à ceux des producteurs ayant refusé d'adhérer.",
+     "correcte": false,
+     "feedback": "Incorrect. Ceux qui refusent diffèrent systématiquement des adhérents : c'est un biais de sélection caractérisé."
+    },
+    {
+     "id": "c",
+     "texte": "Recueillir les témoignages des bénéficiaires sur l'utilité perçue des formations reçues.",
+     "correcte": false,
+     "feedback": "Incorrect. Le déclaratif est précieux pour comprendre les mécanismes, mais ne mesure aucun effet attribuable."
+    },
+    {
+     "id": "d",
+     "texte": "Extrapoler à l'ensemble de la zone les résultats obtenus sur les parcelles de démonstration du projet.",
+     "correcte": false,
+     "feedback": "Incorrect. Les parcelles de démonstration sont conduites dans des conditions privilégiées et non représentatives."
+    },
+    {
+     "id": "e",
+     "texte": "Comparer les bénéficiaires à la moyenne régionale publiée par le service statistique.",
+     "correcte": false,
+     "feedback": "Incorrect. La moyenne régionale agrège des zones et des systèmes différents et ne constitue pas un groupe de comparaison valide."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": true,
+     "feedback": "Correct. Aucune de ces approches ne construit un contrefactuel crédible : toutes confondent l'effet du projet avec d'autres facteurs."
+    },
+    {
+     "id": "f",
+     "texte": "Reconduire l'enquête sur un plus grand nombre de bénéficiaires pour améliorer la précision.",
+     "correcte": false,
+     "feedback": "Incorrect. Augmenter la taille de l'échantillon améliore la précision, mais un biais reproduit sur davantage d'observations reste un biais."
+    }
+   ],
+   "feedback_general": "Attribuer un effet suppose de construire un contrefactuel, c'est-à-dire d'estimer ce qui se serait produit sans le projet. Chaque option proposée échoue sur ce point : la comparaison avant-après confond l'effet du projet et celui du climat ; la comparaison avec des non-adhérents auto-sélectionnés confond l'effet du projet et les différences préexistantes entre les deux groupes ; le déclaratif, les parcelles de démonstration et les moyennes régionales ne constituent pas des comparaisons valides. Les approches recevables construisent explicitement le contrefactuel : assignation aléatoire lorsque c'est possible, ou à défaut double différence combinée à un appariement sur caractéristiques observables, méthode des variables instrumentales, ou discontinuité de régression sur un critère d'éligibilité. Le point décisif se joue au moment de la conception du projet, par la collecte d'une situation de référence sur les deux groupes.",
+   "source": "Banque mondiale, L'évaluation d'impact en pratique ; OCDE-CAD, Critères d'évaluation."
+  },
+  {
+   "id": "B46",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 1,
+   "type": "multiple",
+   "enonce": "Une coopérative de producteurs peine à assurer sa pérennité après la fin de l'appui projet. Quels facteurs conditionnent la viabilité d'une organisation de producteurs ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Un service réellement rendu aux membres, qu'il s'agisse d'approvisionnement, de commercialisation groupée ou d'accès au crédit, justifiant leur adhésion.",
+     "correcte": true,
+     "feedback": "Correct. Une organisation qui ne rend pas de service concret se vide de ses membres dès la fin des subventions."
+    },
+    {
+     "id": "b",
+     "texte": "Une gouvernance transparente : renouvellement des instances, comptes présentés en assemblée, contrôle interne.",
+     "correcte": true,
+     "feedback": "Correct. La confiance est le capital principal de ce type d'organisation."
+    },
+    {
+     "id": "c",
+     "texte": "Un fonds de roulement propre et une capacité de gestion financière, faute de quoi l'organisation dépend entièrement de financements externes.",
+     "correcte": true,
+     "feedback": "Correct. Sans trésorerie propre, aucune fonction économique n'est possible."
+    },
+    {
+     "id": "d",
+     "texte": "Un statut juridique clair et des règles internes connues et appliquées par les membres.",
+     "correcte": true,
+     "feedback": "Correct. Le statut conditionne l'accès au crédit, aux marchés formels et à la représentation."
+    },
+    {
+     "id": "e",
+     "texte": "Un effectif de membres le plus élevé possible, la taille garantissant à elle seule la solidité de l'organisation.",
+     "correcte": false,
+     "feedback": "Incorrect. Une croissance rapide sans cohésion ni service rendu fragilise l'organisation plutôt qu'elle ne la renforce."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre facteurs proposés sont déterminants."
+    }
+   ],
+   "feedback_general": "Une organisation de producteurs viable repose sur la combinaison d'une fonction économique réelle, d'une gouvernance légitime, de moyens financiers propres et d'un cadre juridique clair. La cause d'échec la plus fréquente est identifiable dès la conception du projet : l'organisation a été créée pour recevoir un appui plutôt que pour rendre un service, et disparaît avec le financement. Un indicateur simple permet d'anticiper le risque : les membres seraient-ils prêts à payer pour le service rendu si le projet s'arrêtait demain.",
+   "source": "FAO, Développement des organisations de producteurs ; AgriCord/IFAD, Farmers' organizations development."
+  },
+  {
+   "id": "B47",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un projet veut promouvoir le warrantage, mécanisme par lequel un producteur dépose sa récolte dans un magasin sécurisé et obtient un crédit gagé sur ce stock, qu'il rembourse en vendant plus tard dans la saison. Quelles conditions sont nécessaires à son bon fonctionnement ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Un écart de prix saisonnier suffisant entre la récolte et la période de soudure, supérieur au coût du crédit et du stockage.",
+     "correcte": true,
+     "feedback": "Correct. Sans écart saisonnier suffisant, le mécanisme n'a pas de base économique."
+    },
+    {
+     "id": "b",
+     "texte": "Un magasin sécurisé à double serrure ou équivalent, garantissant que le stock ne peut être retiré sans l'accord des deux parties.",
+     "correcte": true,
+     "feedback": "Correct. C'est la garantie matérielle sur laquelle repose la confiance de l'institution financière."
+    },
+    {
+     "id": "c",
+     "texte": "Un produit stockable dans de bonnes conditions et une qualité de mise en stock maîtrisée, faute de quoi la garantie se dégrade.",
+     "correcte": true,
+     "feedback": "Correct. Un stock qui se détériore détruit simultanément le remboursement et la garantie."
+    },
+    {
+     "id": "d",
+     "texte": "Une institution financière partenaire acceptant le stock comme garantie et pratiquant des conditions compatibles avec la marge attendue.",
+     "correcte": true,
+     "feedback": "Correct. Le mécanisme est un partenariat : sans institution financière engagée, il n'existe pas."
+    },
+    {
+     "id": "e",
+     "texte": "Une garantie de prix minimum donnée par l'État, indispensable au fonctionnement du dispositif.",
+     "correcte": false,
+     "feedback": "Incorrect. Le warrantage fonctionne sur la saisonnalité naturelle des prix et ne suppose pas de prix garanti."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre conditions proposées sont nécessaires."
+    }
+   ],
+   "feedback_general": "Le warrantage répond à un problème classique : le producteur vend à la récolte, au prix le plus bas, parce qu'il a besoin de liquidités immédiates. Le mécanisme lui permet d'obtenir cette liquidité sans vendre, et de bénéficier ensuite de la hausse saisonnière. Sa viabilité repose sur quatre piliers : un différentiel de prix saisonnier réel, une sécurisation physique du stock, une qualité de conservation maîtrisée, et un partenariat financier effectif. Le risque principal est un retournement du différentiel de prix, par exemple lors d'une année d'importations massives : il se gère par la prudence sur les volumes engagés et par une information régulière sur les marchés.",
+   "source": "FAO/IFAD, Le warrantage en Afrique de l'Ouest ; Inter-réseaux, Warrantage et crédit-stockage."
+  },
+  {
+   "id": "B48",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 1,
+   "type": "multiple",
+   "enonce": "Le service de vulgarisation constate qu'un conseiller pour plusieurs milliers d'exploitations ne permet pas une couverture satisfaisante. Quelles approches complémentaires peuvent démultiplier le conseil agricole ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "S'appuyer sur des producteurs relais formés, animant leur groupe de voisinage sous supervision technique du service.",
+     "correcte": true,
+     "feedback": "Correct. Le relais paysan est l'approche de démultiplication la plus répandue, à condition que la supervision technique existe réellement."
+    },
+    {
+     "id": "b",
+     "texte": "Mobiliser la radio de proximité dans les langues locales, avec des messages calés sur le calendrier cultural.",
+     "correcte": true,
+     "feedback": "Correct. La radio reste l'outil de masse le plus efficace en milieu rural, notamment pour l'alerte et le rappel de calendrier."
+    },
+    {
+     "id": "c",
+     "texte": "Utiliser des messages téléphoniques ou vocaux pour l'alerte phytosanitaire et l'information sur les marchés.",
+     "correcte": true,
+     "feedback": "Correct. Ces canaux conviennent bien aux messages courts, urgents et datés."
+    },
+    {
+     "id": "d",
+     "texte": "Organiser des visites d'échange entre producteurs et des journées de démonstration sur parcelles conduites en conditions réelles.",
+     "correcte": true,
+     "feedback": "Correct. Le témoignage d'un pair sur sa propre parcelle est l'un des vecteurs d'adoption les plus puissants."
+    },
+    {
+     "id": "e",
+     "texte": "Remplacer intégralement le conseil de terrain par la diffusion de brochures écrites.",
+     "correcte": false,
+     "feedback": "Incorrect. L'écrit seul exclut les producteurs non alphabétisés et ne permet ni l'adaptation au contexte, ni le dialogue."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre approches proposées sont pertinentes."
+    }
+   ],
+   "feedback_general": "Aucun canal ne suffit à lui seul, et le choix se fait selon la nature du message. Les messages simples, urgents et datés passent bien par la radio et le téléphone. Les changements de pratique complexes exigent un apprentissage par l'observation et l'échange, donc des dispositifs de groupe et des démonstrations. Le conseil individualisé reste nécessaire pour les décisions stratégiques d'exploitation. Deux conditions traversent toutes ces approches : la qualité technique du contenu, qui suppose un lien vivant avec la recherche, et l'existence d'un retour du terrain vers le service, sans lequel le conseil se déconnecte des problèmes réels des producteurs.",
+   "source": "GFRAS, Nouvelles orientations du conseil agricole ; FAO, Systèmes de vulgarisation et de conseil agricole."
+  },
+  {
+   "id": "B49",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 2,
+   "type": "unique",
+   "enonce": "Une analyse de chaîne de valeur sur l'oignon établit les prix suivants par kilogramme : le producteur vend 22 MRU au collecteur, le collecteur revend 34 MRU au grossiste, le grossiste revend 45 MRU au détaillant, et le détaillant vend 60 MRU au consommateur. Quelle part du prix payé par le consommateur revient au producteur ?",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Environ 37 %.",
+     "correcte": true,
+     "feedback": "Correct. 22 / 60 = 0,367, soit environ 37 %."
+    },
+    {
+     "id": "b",
+     "texte": "Environ 49 %.",
+     "correcte": false,
+     "feedback": "Incorrect. Ne correspond à aucun rapport présent dans les données."
+    },
+    {
+     "id": "c",
+     "texte": "Environ 22 %.",
+     "correcte": false,
+     "feedback": "Incorrect. Le prix au producteur en MRU a été confondu avec un pourcentage."
+    },
+    {
+     "id": "d",
+     "texte": "Environ 63 %.",
+     "correcte": false,
+     "feedback": "Incorrect. C'est la part cumulée des intermédiaires, complément de la réponse correcte."
+    },
+    {
+     "id": "e",
+     "texte": "Environ 25 %.",
+     "correcte": false,
+     "feedback": "Incorrect. Résultat approximatif ne correspondant pas au calcul exact."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. La part d'environ 37 % est exacte."
+    }
+   ],
+   "feedback_general": "La part du producteur dans le prix final est un indicateur descriptif utile, mais son interprétation demande de la prudence. Une marge d'intermédiaire n'est pas un profit : elle couvre le transport, les pertes physiques, le stockage, le financement et le risque de prix, postes particulièrement lourds sur un produit périssable et sur de longues distances. Une part faible signale un point à examiner, non une preuve d'exploitation. L'analyse pertinente consiste à décomposer chaque marge en coûts et en profit net, à comparer le résultat aux performances d'autres circuits, et à identifier les postes réductibles, souvent les pertes et le transport, plutôt qu'à supprimer des acteurs dont la fonction devrait être assurée par quelqu'un d'autre.",
+   "source": "FAO, Analyse des chaînes de valeur agroalimentaires ; Value Links, Méthodologie d'analyse des filières."
+  },
+  {
+   "id": "B50",
+   "domaine": "Économie agricole, projets & vulgarisation",
+   "difficulte": 2,
+   "type": "multiple",
+   "enonce": "Un conseiller accompagne une exploitation dont le compte d'exploitation est bénéficiaire mais qui se trouve pourtant en difficulté de trésorerie chaque année à la même période. Quelles analyses et recommandations sont pertinentes ?",
+   "consigne": "Sélectionnez toutes les réponses applicables.",
+   "options": [
+    {
+     "id": "a",
+     "texte": "Établir un plan de trésorerie mensuel, le résultat annuel ne renseignant pas sur le décalage entre les décaissements et les encaissements.",
+     "correcte": true,
+     "feedback": "Correct. Rentabilité et trésorerie sont deux notions distinctes : une exploitation rentable peut être en cessation de paiement."
+    },
+    {
+     "id": "b",
+     "texte": "Identifier les postes de dépenses concentrés en début de campagne, notamment les intrants et les travaux de préparation, et rechercher un échelonnement ou un crédit de campagne adapté.",
+     "correcte": true,
+     "feedback": "Correct. Le décalage vient presque toujours de la concentration des charges en amont des recettes."
+    },
+    {
+     "id": "c",
+     "texte": "Examiner les possibilités d'étalement des ventes ou de diversification vers des productions dont les recettes tombent à d'autres périodes.",
+     "correcte": true,
+     "feedback": "Correct. Étaler les entrées d'argent est le levier structurel le plus efficace."
+    },
+    {
+     "id": "d",
+     "texte": "Vérifier si le besoin de liquidité conduit à des ventes précipitées à bas prix juste après la récolte, ce qui dégrade le revenu.",
+     "correcte": true,
+     "feedback": "Correct. C'est le cercle vicieux classique : la contrainte de trésorerie détruit une part du revenu année après année."
+    },
+    {
+     "id": "e",
+     "texte": "Conclure que l'exploitation n'est pas rentable et recommander l'abandon de la production principale.",
+     "correcte": false,
+     "feedback": "Incorrect. L'énoncé indique explicitement un compte d'exploitation bénéficiaire : le problème est de calendrier, non de rentabilité."
+    },
+    {
+     "id": "z",
+     "texte": "Aucune des réponses proposées.",
+     "correcte": false,
+     "feedback": "Incorrect. Quatre analyses proposées sont pertinentes."
+    }
+   ],
+   "feedback_general": "Le compte d'exploitation mesure la performance sur une année complète ; il ne dit rien du moment où l'argent entre et sort. En agriculture, les charges se concentrent en début de cycle et les recettes arrivent après la récolte, ce qui crée un besoin en fonds de roulement structurel. Un plan de trésorerie mensuel rend ce décalage visible et permet d'agir sur trois leviers : décaler ou échelonner les dépenses, avancer ou étaler les recettes par la diversification et le stockage, et couvrir le creux résiduel par un instrument financier adapté. Le coût caché d'une trésorerie mal gérée est souvent invisible dans les comptes : ce sont les ventes précipitées au plus bas prix de l'année.",
+   "source": "FAO, Gestion financière des exploitations agricoles ; Memento de l'agronome, CIRAD-GRET."
+  }
+ ]
+}
