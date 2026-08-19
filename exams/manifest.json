@@ -21,6 +21,16 @@
       "questions": 50,
       "duree_min": 120,
       "statut": "publie"
+    },
+    {
+      "slug": "exam-C",
+      "fichier": "exams/exam-C.json",
+      "titre": "Épreuve C — examen blanc final",
+      "resume": "50 questions dont 5 mises en situation longues avec grille de correction. Palier le plus exigeant : à passer en dernier.",
+      "niveau": "Confirmé à expert",
+      "questions": 50,
+      "duree_min": 120,
+      "statut": "publie"
     }
   ]
 }
